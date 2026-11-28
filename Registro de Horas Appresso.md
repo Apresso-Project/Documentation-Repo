@@ -192,4 +192,13 @@ _Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El to
 | Felipe      |   S5   |   1   |
 | **Total**   |        | **9** |
 
+## 5.1.1 — Pedidos en cocina
+
+| Nombre      | Semana | Horas |
+| ----------- | :----: | :---: |
+| Juan Aragon |   S5   |   9   |
+|             |        |       |
+|             |        |       |
+| **Total**   |        | **7** |
+
 _Las 5 h corresponden al despliegue interno adelantado por CC-03, fuera del alcance del despliegue final de producción de 8.5.1. Se incluyen en las horas reales trabajadas._
