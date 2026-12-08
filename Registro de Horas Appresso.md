@@ -228,4 +228,13 @@ _Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El to
 |               |        |       |
 | **Total**     |        | **10** |
 
+## 6.3.1.  Ingresos y retiros directos
+
+| Nombre        | Semana | Horas |
+| ------------- | :----: | :---: |
+| David mujanajinsoy| S6   |   6   |
+|               |        |       |
+|               |        |       |
+| **Total**     |        | **6** |
+
 _Las 5 h corresponden al despliegue interno adelantado por CC-03, fuera del alcance del despliegue final de producción de 8.5.1. Se incluyen en las horas reales trabajadas._
