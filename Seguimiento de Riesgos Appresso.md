@@ -118,11 +118,11 @@ Además, **la fecha de entrega del curso cambia al 15/12/2026** (antes 17/12). C
 |-----------|-----------:|-----------:|-----------:|-----------:|
 | Valor planificado (PV) | $2.195.000 | $2.465.000 | $4.225.000 | $5.215.000 |
 | Valor ganado (EV) | $785.000 | $1.625.000 | $3.155.000 | $3.635.000 |
-| Costo real (AC) | $1.805.000 | $2.570.000 | $3.575.000 | $3.875.000 (parcial) |
+| Costo real (AC) | $1.805.000 | $2.570.000 | $3.575.000 | $4.340.000 (parcial) |
 | Variación de cronograma (SV) | −$1.410.000 | −$840.000 | −$1.070.000 | −$1.580.000 |
-| Variación de costo (CV) | −$1.020.000 | −$945.000 | −$420.000 | −$240.000 (parcial) |
+| Variación de costo (CV) | −$1.020.000 | −$945.000 | −$420.000 | −$705.000 (parcial) |
 | SPI | 0,36 🔴 | 0,66 🔴 | 0,75 🔴 | 0,70 🔴 |
-| CPI | 0,43 🔴 | 0,63 🔴 | 0,88 🟡 | 0,94 🟡 (provisional) |
+| CPI | 0,43 🔴 | 0,63 🔴 | 0,88 🟡 | 0,84 🔴 (provisional) |
 
 - **R-01 y R-08.** En S4 se cerraron cinco paquetes y quedaron nueve terminados en total. La ruta crítica tiene 14 de sus 49 días de duración planificada cubiertos por paquetes terminados (8.1.1, 2.1.1, 2.3.1 y 3.1.1). Quedan 35 días de duración planificada para paquetes críticos sin cerrar frente a 24 días disponibles del 22/11 al 15/12. El déficit es de **11 días** con este cálculo. Si se dedica la duración completa del plan a cada paquete crítico sin cerrar, la fecha de este escenario es el **26/12/2026**. 6.1.1 está en revisión y su esfuerzo restante puede ser menor a su duración completa. Este cálculo corresponde a la línea base anterior al recorte. La sección 3.1.3 muestra el efecto de la decisión del 21/11.
 - **R-02 y R-12.** En S4 se registraron 51 h. Felipe y Diego Gómez aportaron 23 h de ese corte y 112 de las 166 h acumuladas. El trabajo de S4 quedó más repartido. Sigue pendiente verificar el cumplimiento de la dedicación prevista y acordar suplentes para los trabajos críticos.
@@ -140,7 +140,7 @@ Además, **la fecha de entrega del curso cambia al 15/12/2026** (antes 17/12). C
 
 - **R-01 y R-08.** 6.2.1, 6.3.1 y 8.5.1 quedaron terminados. En total se reconocen **20 de 30 paquetes**. Queda por registrar el alcance efectivo de la entrega del 08/12, según la sección 3.1.4.
 - **R-04, R-05 y R-14.** 5.2.1, 6.3.2, 7.2.1 y 7.2.2 estaban en revisión. Los encargados verifican las pruebas que les correspondan.
-- **Costo.** El AC parcial incluye las **253 h registradas** y el primer pago de Claude Code. Las horas de 6.2.1, 6.3.1, 6.3.2, 7.2.1 y 7.2.2 siguen pendientes. Se usaron los planes gratuitos, sin compra de dominio ni renovación de Claude Code. Ver [Métricas](Métricas%20de%20Proyecto%20Appresso.md#41-corte-del-05122026-s6-día-39) y [Presupuesto](Presupuesto%20Appresso.md).
+- **Costo.** El AC parcial incluye las **284 h registradas** y el primer pago de Claude Code. Siguen pendientes las horas de 7.2.1 y 7.2.2. Se usaron los planes gratuitos, sin compra de dominio ni renovación de Claude Code. Ver [Métricas](Métricas%20de%20Proyecto%20Appresso.md#41-corte-del-05122026-s6-día-39) y [Presupuesto](Presupuesto%20Appresso.md).
 
 ### 3.1.3 Decisiones de la reunión de control del 21/11/2026
 

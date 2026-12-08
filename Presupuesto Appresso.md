@@ -186,12 +186,12 @@ El cálculo inicial combinó la exposición residual estimada de los cinco riesg
 |-----------|:------------:|----------------:|------:|
 | Valor planificado (PV) | 337 h · $5.055.000 | $160.000 | **$5.215.000** |
 | Valor ganado (EV) | 237 h · $3.555.000 | $80.000 | **$3.635.000** |
-| AC parcial | 253 h registradas · $3.795.000 | $80.000 | **$3.875.000** |
+| AC parcial | 284 h registradas · $4.260.000 | $80.000 | **$4.340.000** |
 
-- El costo computado representa **68,9 %** del BAC. El CV es **−$240.000** y el CPI **0,94**, ambos provisionales.
+- El costo computado representa **77,2 %** del BAC. El CV es **−$705.000** y el CPI **0,84**, ambos provisionales.
 - Al 28/11, S5 quedó reconstruido con **$3.155.000 de EV** y **$3.575.000 de AC**, correspondientes a 17 paquetes terminados, 233 h registradas y el primer pago de Claude Code. En S6 se cerraron 6.2.1, 6.3.1 y 8.5.1, con **$480.000 de EV adicional**.
-- En S6 siguen pendientes las horas reales de 6.2.1, 6.3.1, 6.3.2, 7.2.1 y 7.2.2. El costo de 8.5.1 incluye las 11 h de S5 y las 6 h de S6.
-- Con el BAC completo de CC-03, el EAC provisional de referencia es **$5.863.000** al costo planificado del trabajo restante o **≈ $5.994.000** si se mantiene el CPI. Para determinar el costo final de la entrega del curso faltan confirmar el alcance entregado y registrar las horas pendientes. Ver los [pronósticos](Métricas%20de%20Proyecto%20Appresso.md#45-pronósticos).
+- En S6 se incorporaron 31 h de 6.2.1, 6.3.1 y 6.3.2. Siguen pendientes las horas de 7.2.1 y 7.2.2. El costo de 8.5.1 incluye las 11 h de S5 y las 6 h de S6.
+- Con el BAC completo de CC-03, el EAC provisional de referencia es **$6.328.000** al costo planificado del trabajo restante o **≈ $6.714.000** si se mantiene el CPI. Para determinar el costo final de la entrega del curso faltan confirmar el alcance entregado y registrar las horas pendientes. Ver los [pronósticos](Métricas%20de%20Proyecto%20Appresso.md#45-pronósticos).
 
 ---
 

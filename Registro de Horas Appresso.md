@@ -22,7 +22,7 @@
 | S3 | 14/11 | 75 | 115 |
 | S4 | 21/11 | 59 | 174 |
 | S5 | 28/11 | 59 | 233 |
-| S6 | 05/12 | 20 | 253 |
+| S6 | 05/12 | 51 | 284 |
 
 _Las semanas de las horas registradas fueron confirmadas por el gerente el 16/11/2026._
 
@@ -205,6 +205,15 @@ _Las 11 h de S5 corresponden al despliegue interno anticipado por CC-03. Las 6 h
 |             |        |       |
 | **Total** | | **11** |
 
+## 6.2.1 — Transferencias QR
+
+| Nombre      | Semana | Horas |
+| ----------- | :----: | :---: |
+| Juan Aragon |   S6   |   15  |
+|             |        |       |
+|             |        |       |
+| **Total**   |        | **15** |
+
 ## 4.2.1 — Envío, consulta y vinculación de clientes
 
 | Nombre | Semana | Horas |
@@ -226,7 +235,25 @@ _Las 11 h de S5 corresponden al despliegue interno anticipado por CC-03. Las 6 h
 
 | Nombre        | Semana | Horas |
 | ------------- | :----: | :---: |
-| Diego Bolaños |   S6   |   6   |
+| Diego Gomez |   S6   |   6   |
+|               |        |       |
+|               |        |       |
+| **Total**     |        | **6** |
+
+## 6.3.2 — Solicitudes de retiro y trazabilidad
+
+| Nombre        | Semana | Horas |
+| ------------- | :----: | :---: |
+| Diego Gomez |   S6   |   10   |
+|               |        |       |
+|               |        |       |
+| **Total**     |        | **10** |
+
+## 6.3.1 — Ingresos y retiros directos
+
+| Nombre        | Semana | Horas |
+| ------------- | :----: | :---: |
+| David mujanajinsoy| S6   |   6   |
 |               |        |       |
 |               |        |       |
 | **Total**     |        | **6** |
