@@ -1,6 +1,6 @@
 # PRESUPUESTO — APPRESSO
 
-> **Estado:** borrador v0.5. Incorpora el cambio CC-03 aprobado el 21/11/2026. Se actualiza la línea base de costo por el recorte. Las respuestas a riesgos, la reserva y el costo presupuestal total siguen en conciliación.
+> **Estado:** borrador v0.6. Incorpora el seguimiento de costos del 28/11 y el cambio CC-03 aprobado el 21/11/2026. Se actualiza la línea base de costo por el recorte. Las respuestas a riesgos, la reserva y el costo presupuestal total siguen en conciliación.
 > **Responsable:** Felipe Salcedo (entregable 1.2.1 — Plan temporal, económico y de riesgos).
 > **Moneda:** pesos colombianos (COP).
 > **Fuentes:** [Cronograma](cronograma-Appresso.md) (horas por entregable), [Métricas del Proyecto](Métricas%20de%20Proyecto%20Appresso.md) y [Registro de Horas](Registro%20de%20Horas%20Appresso.md) (costo real), [Plan de Riesgos](Plan%20de%20Riesgos%20Appresso.md) (estimación inicial) y [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md) (respuestas y exposición vigentes).
@@ -178,16 +178,18 @@ El cálculo inicial combinó la exposición residual estimada de los cinco riesg
 - **Línea base de costo para las métricas (BAC):** 361 h de entregables ($5.415.000) + costos directos ($208.000) = **$5.623.000**. CC-03 reduce el BAC anterior de $5.773.000 en $150.000. Las respuestas a riesgos y la reserva siguen fuera del BAC.
 - **Actualización pendiente de cuantificar:** costo de recuperación de R-01, R-02 y R-10, respuestas y exposición residual de los críticos abiertos (R-05, R-11, R-12 y R-13), y gastos directos asociados. El total actualizado queda pendiente de validar y aprobar. El presupuesto de referencia anterior fue $9.267.500. La reducción de $150.000 corresponde al recorte de 10 h, con los importes iniciales de riesgos y reserva sujetos a conciliación.
 
-### 6.1 Seguimiento de costos al 21/11/2026
+### 6.1 Seguimiento de costos al 28/11/2026
 
 | Indicador | Mano de obra | Costos directos | Total |
 |-----------|:------------:|----------------:|------:|
-| Valor planificado (PV) | 159 h · $2.385.000 | $80.000 | **$2.465.000** |
-| Valor ganado (EV) | 103 h · $1.545.000 | $80.000 | **$1.625.000** |
-| Costo real (AC) | 166 h · $2.490.000 | $80.000 | **$2.570.000** |
+| Valor planificado (PV) | 271 h · $4.065.000 | $160.000 | **$4.225.000** |
+| Valor ganado (EV) | 159 h · $2.385.000 | $80.000 | **$2.465.000** |
+| AC parcial | 207 h · $3.105.000 | $80.000 | **$3.185.000** |
 
-- El costo real equivalía al **44,5 %** del BAC del corte. Sobre el BAC vigente tras CC-03 representa el **45,7 %**. La variación de costo (CV) es **−$945.000** y el CPI es **0,63**, frente a 0,43 al corte anterior.
-- El pronóstico de costo final (EAC) con el BAC de CC-03 es **$6.568.000** si el trabajo restante sale según lo planificado, y **$8.893.000** si se mantiene el rendimiento acumulado. Son los escenarios de las métricas para el BAC, con la reserva y las respuestas a riesgos en líneas aparte.
+- El costo computado representa **56,6 %** del BAC. El CV es **−$720.000** y el CPI, **0,77**. El AC, el CV, el CPI y los pronósticos son provisionales. El costo pendiente de 4.2.1 todavía no está incluido.
+- Los 13 paquetes terminados acumularon **190 h** frente a **159 h** de plan. La desviación neta en esos paquetes es **31 h ($465.000)**. La aprobación histórica de S4 se conserva en la sección 7.1.
+- Con el trabajo restante al costo planificado el EAC es **$6.343.000**. Al sostener el CPI acumulado es **≈ $7.265.000**. Ver la [reconstrucción y pronósticos](Métricas%20de%20Proyecto%20Appresso.md).
+- Se incluyen los $80.000 pagados el 28/10. Los $80.000 programados para el 28/11 se contabilizan en PV y su ejecución queda pendiente de registro.
 
 ---
 

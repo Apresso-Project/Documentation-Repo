@@ -48,7 +48,7 @@ const D = [
   {s:'S2', corte:'07/11', pv:1295000, ev:455000, ac:680000},   // EV: 1.1.1 y 1.2.1. AC: 40 h acumuladas + Claude Code
   {s:'S3', corte:'14/11', pv:2195000, ev:785000, ac:1805000},  // AC: 115 h registradas (20 h anotadas después del corte) + Claude Code
   {s:'S4', corte:'21/11', pv:2465000, ev:1625000, ac:2570000}, // 9 paquetes terminados (103 h). AC: 166 h registradas + Claude Code
-  {s:'S5', corte:'28/11', pv:4225000, ev:null,   ac:null},     // incluye el segundo pago de Claude Code
+  {s:'S5', corte:'28/11', pv:4225000, ev:2465000, ac:3185000, parcial:true}, // Corte reconstruido de S5
   {s:'S6', corte:'05/12', pv:5215000, ev:null,   ac:null},
   {s:'S7', corte:'12/12', pv:5623000, ev:null,   ac:null},     // incluye el dominio
   {s:'S8', corte:'19/12', pv:5623000, ev:null,   ac:null},
@@ -125,14 +125,14 @@ function tabla() {
   D.forEach(d => {
     const sv = d.ev == null ? null : d.ev - d.pv;
     const cv = (d.ev == null || d.ac == null) ? null : d.ev - d.ac;
-    h += `<tr><td>${d.s}</td><td>${d.corte}${d.real ? ' (medido el ' + d.real + ')' : ''}</td>`
+    h += `<tr><td>${d.s}</td><td>${d.corte}${d.parcial ? ' (AC parcial)' : ''}</td>`
       + `<td>${fmtPct(d.pv)} · ${fmtCOP(d.pv)}</td><td>${fmtPct(d.ev)} · ${fmtCOP(d.ev)}</td><td>${fmtPct(d.ac)} · ${fmtCOP(d.ac)}</td>`
       + `<td>${sv == null ? '—' : (sv < 0 ? '−' : '') + fmtCOP(Math.abs(sv))}</td>`
       + `<td>${cv == null ? '—' : (cv < 0 ? '−' : '') + fmtCOP(Math.abs(cv))}</td><td>${idx(d.ev, d.pv)}</td><td>${idx(d.ev, d.ac)}</td></tr>`;
   });
   t.innerHTML = h;
   document.getElementById('nota').textContent =
-    'Los porcentajes usan el BAC de CC-03 en todos los cortes. El EV de S1 y S2 es provisional según lo informado por el equipo. El AC usa 18 h en S1, 40 h acumuladas en S2, 115 h en S3 y 166 h en S4. S3 incluye 20 h anotadas después del corte. El AC de S1 a S4 incluye $80.000 de Claude Code pagados el 28/10. El segundo pago está programado para el 28/11. Para actualizar, editar el arreglo D al inicio del script en cada corte (valores acumulados, en pesos).';
+    'Los porcentajes usan el BAC de CC-03. Se conservan S1 a S4. S5 usa la reconstrucción del corte con el trabajo realizado al 28/11. El AC de S5 excluye las horas previas pendientes de 4.2.1. El segundo pago de Claude Code se incluye en PV. El EV y el AC usan únicamente los pagos registrados.';
 }
 
 dibujar();

@@ -1,10 +1,10 @@
 # MÉTRICAS DE PROYECTO — APPRESSO
 
-> **Estado:** borrador v0.5. Último corte medido: **21/11/2026** (S4). La actualización incorpora CC-03, aprobado en la reunión de control del 21/11, y conserva la ejecución acumulada registrada en S1 a S4.
+> **Estado:** borrador v0.6. Último corte reconstruido **28/11/2026 (S5)**. Cifras provisionales sujetas a la conciliación indicada en la sección 4.1.
 > **Responsable del registro:** Felipe Salcedo (gerente del proyecto).
 > **Fuentes:** [Cronograma](cronograma-Appresso.md), [Presupuesto](Presupuesto%20Appresso.md), [EDT Completa](EDT%20Completa.md), [Diccionario de la EDT](EDT%20y%20OBS/Diccionario-EDT-Appresso.md), [Plan de Calidad](Plan%20de%20Calidad%20Appresso.md) y [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md).
 
-Este archivo define **cómo se mide** el proyecto y registra las métricas de cada corte. La lectura del corte del 21/11 y las decisiones registradas se recogen en [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md), sección 3.1.2.
+Este archivo define **cómo se mide** el proyecto y registra las métricas de cada corte. La lectura del corte de S5 se recoge en [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md), sección 3.1.2.
 
 > **Datos provisionales.** Las cifras marcadas como *provisional* salen del historial del repositorio y de lo que el gerente conoce. Las horas reales (costo real) salen del [Registro de Horas](Registro%20de%20Horas%20Appresso.md).
 
@@ -75,7 +75,7 @@ Desde CC-03 se usa la línea base revisada para planificar lo pendiente. Los val
 
 ## 3. Línea base paquete por paquete
 
-Estado al corte del 21/11/2026 y fechas del plan vigente tras CC-03. **Valor ganado con la regla 0/100:** un paquete terminado vale el 100 % de su costo, y uno no terminado vale 0 %, aunque esté a punto de completarse.
+Estado al corte del 28/11/2026 y fechas del plan vigente tras CC-03. **Valor ganado con la regla 0/100:** un paquete terminado vale el 100 % de su costo, y uno no terminado vale 0 %, aunque esté a punto de completarse.
 
 | Código | Entregable | Horas | BAC | Inicio plan | Fin plan | Estado | EV |
 |--------|-----------|:-----:|----:|:-----------:|:--------:|--------|---:|
@@ -86,14 +86,14 @@ Estado al corte del 21/11/2026 y fechas del plan vigente tras CC-03. **Valor gan
 | 2.2.1 | Módulo de administración de usuarios | 10 | $150.000 | 03/11 | 05/11 | Terminado (18/11) | $150.000 |
 | 2.3.1 | Control de acceso por rol y acceso remoto | 16 | $240.000 | 03/11 | 06/11 | Terminado (17/11) | $240.000 |
 | 3.1.1 | Gestión de productos y categorías | 14 | $210.000 | 07/11 | 10/11 | Terminado (20/11) | $210.000 |
-| 3.2.1 | Control de existencias | 14 | $210.000 | 11/11 | 14/11 | No iniciado | $0 |
-| 3.3.1 | Consulta del menú y visualización en cocina | 14 | $210.000 | 11/11 | 14/11 | No iniciado | $0 |
-| 4.1.1 | Creación de comandas | 18 | $270.000 | 15/11 | 19/11 | No iniciado | $0 |
-| 4.2.1 | Envío, consulta y vinculación de clientes | 12 | $180.000 | 20/11 | 22/11 | No iniciado | $0 |
-| 4.2.2 | Modificación y cancelación de pedidos | 12 | $180.000 | 20/11 | 22/11 | No iniciado | $0 |
-| 5.1.1 | Visualización de pedidos en cocina | 12 | $180.000 | 20/11 | 22/11 | No iniciado | $0 |
+| 3.2.1 | Control de existencias | 14 | $210.000 | 11/11 | 14/11 | Terminado (24/11) | $210.000 |
+| 3.3.1 | Consulta del menú y visualización en cocina | 14 | $210.000 | 11/11 | 14/11 | Terminado (25/11) | $210.000 |
+| 4.1.1 | Creación de comandas | 18 | $270.000 | 15/11 | 19/11 | Terminado (27/11) | $270.000 |
+| 4.2.1 | Envío, consulta y vinculación de clientes | 12 | $180.000 | 20/11 | 22/11 | En curso (horas previas pendientes) | $0 |
+| 4.2.2 | Modificación y cancelación de pedidos | 12 | $180.000 | 20/11 | 22/11 | En curso (3 h al corte) | $0 |
+| 5.1.1 | Visualización de pedidos en cocina | 12 | $180.000 | 20/11 | 22/11 | En curso (3 h al corte) | $0 |
 | 5.2.1 | Gestión de estados y notificación al mesero | 8 | $120.000 | 23/11 | 24/11 | No iniciado | $0 |
-| 6.1.1 | Registro de pagos | 10 | $150.000 | 20/11 | 22/11 | En revisión (6 h reales) | $0 |
+| 6.1.1 | Registro de pagos | 10 | $150.000 | 20/11 | 22/11 | En revisión (6 h al corte) | $0 |
 | 6.2.1 | Transferencias QR | 14 | $210.000 | 23/11 | 26/11 | No iniciado | $0 |
 | 6.3.1 | Ingresos y retiros directos | 8 | $120.000 | 23/11 | 24/11 | No iniciado | $0 |
 | 6.3.2 | Solicitudes de retiro, aprobación y trazabilidad | 16 | $240.000 | 25/11 | 28/11 | No iniciado | $0 |
@@ -107,12 +107,13 @@ Estado al corte del 21/11/2026 y fechas del plan vigente tras CC-03. **Valor gan
 | 8.1.1 | Configuración de arquitectura del proyecto | 12 | $180.000 | 28/10 | 30/10 | Terminado (10/11, *provisional*) | $180.000 |
 | 8.2.1 | Sincronización en tiempo real | 8 | $120.000 | 31/10 | 01/11 | Terminado (16/11) | $120.000 |
 | 8.3.1 | Pruebas | 16 | $240.000 | 02/12 | 05/12 | No iniciado | $0 |
-| 8.4.1 | Seguridad y cumplimiento normativo | 10 | $150.000 | 09/11 | 11/11 | En curso (7 h reales) | $0 |
-| 8.5.1 | Despliegue y documentación técnica | 10 | $150.000 | 06/12 | 08/12 | No iniciado | $0 |
-| | Costos directos incurridos (Claude Code, pago del 28/10 confirmado) | | $80.000 | | | | $80.000 |
-| | **Total (BAC vigente)** | | **$5.623.000** | | | | **$1.625.000** |
+| 8.4.1 | Seguridad y cumplimiento normativo | 10 | $150.000 | 09/11 | 11/11 | Terminado (24/11) | $150.000 |
+| 8.5.1 | Despliegue y documentación técnica | 10 | $150.000 | 06/12 | 08/12 | Despliegue interno adelantado (5 h). Producción pendiente | $0 |
+| | Claude Code | | $160.000 | | | Primer pago registrado | $80.000 |
+| | Dominio | | $48.000 | | | Compra pendiente de confirmar | $0 |
+| | **Total (BAC vigente)** | | **$5.623.000** | | | | **$2.465.000** |
 
-Los 30 paquetes vigentes suman 361 h ($5.415.000) y su EV al corte es $1.545.000 (103 h).
+Los 30 paquetes vigentes suman 361 h ($5.415.000). El EV de mano de obra de los 13 paquetes terminados es $2.385.000 (159 h).
 
 Las fechas de inicio y fin son las tempranas del cronograma, con el calendario de lunes a domingo y el recorte de CC-03. Un paquete sin holgura no puede moverse sin afectar la fecha final.
 
@@ -128,23 +129,19 @@ Las fechas de inicio y fin son las tempranas del cronograma, con el calendario d
 | **EV** | Valor ganado | Cuánto trabajo está hecho de verdad, valorado con el plan | Suma del BAC de los paquetes **terminados** (regla 0/100), más los costos directos incurridos |
 | **AC** | Costo real | Cuánto se ha gastado de verdad para llegar hasta aquí | Horas reales trabajadas × $15.000, de **todos** los paquetes con trabajo, estén o no terminados, más los costos directos pagados |
 
-### 4.1 Corte del 21/11/2026 (día 25)
-
-Los porcentajes de esta tabla usan el BAC de $5.773.000 con el que se registró el corte. La sección 4.3 muestra los porcentajes sobre el BAC vigente de CC-03.
+### 4.1 Corte del 28/11/2026 (S5, día 32)
 
 | Métrica | Mano de obra | Costos directos | Total | % del BAC |
 |---------|:------------:|----------------:|------:|:---------:|
-| PV | 159 h · $2.385.000 | $80.000 | **$2.465.000** | 42,7 % |
-| EV | 103 h · $1.545.000 | $80.000 | **$1.625.000** | 28,1 % |
-| AC | 166 h · $2.490.000 | $80.000 | **$2.570.000** | 44,5 % |
+| PV | 271 h · $4.065.000 | $160.000 | **$4.225.000** | 75,1 % |
+| EV | 159 h · $2.385.000 | $80.000 | **$2.465.000** | 43,8 % |
+| AC parcial | 207 h · $3.105.000 | $80.000 | **$3.185.000** | 56,6 % |
 
-- **PV:** 13 paquetes debían estar terminados al 21/11: 8.1.1, 1.1.1, 8.2.1, 2.1.1, 1.2.1, 2.2.1, 2.3.1, 7.1.1, 3.1.1, 8.4.1, 3.2.1, 3.3.1 y 4.1.1 (159 h).
-- **EV:** 9 paquetes terminados (103 h): los 4 que ya lo estaban (1.1.1, 1.2.1, 8.1.1 y 2.1.1) y 5 de S4 (8.2.1, 2.3.1, 2.2.1, 3.1.1 y 7.1.1). 6.1.1 (en revisión) y 8.4.1 (en curso) valen 0 %. De los planificados faltan 8.4.1, 3.2.1, 3.3.1 y 4.1.1.
-- **AC:** horas reales registradas por persona y semana en [Registro de Horas](Registro%20de%20Horas%20Appresso.md), valoradas a $15.000 por hora, más $80.000 de Claude Code pagados el 28/10. Incluye los paquetes con trabajo, terminados o no.
-- **Antes de CC-02** (lunes a sábado y solo mano de obra), al 14/11: PV 113 h ($1.695.000), EV 47 h ($705.000), AC 95 h ($1.425.000), SPI 0,42 y CPI 0,49 (con las horas registradas entonces).
-
-| Paquete | Horas plan | Horas reales | AC | Estado |
-|---------|:----------:|:------------------------:|---:|--------|
+- **PV.** Al 28/11 debían estar terminados 23 paquetes, equivalentes a 271 h del plan.
+- **EV.** A los nueve paquetes de S4 se sumaron 3.2.1 y 8.4.1 (fusionados el 24/11), 3.3.1 (25/11) y 4.1.1 (27/11). Los cuatro paquetes abiertos 4.2.1, 4.2.2, 5.1.1 y 6.1.1 contabilizan 0 de EV según la regla 0/100.
+- **AC.** Los 13 terminados acumularon 190 h, frente a 159 h de línea base. Se suman 5 h del despliegue interno anticipado, registradas en 8.5.1, y 12 h imputadas al trabajo en curso. El despliegue de producción conserva EV cero. Se incluyen los $80.000 pagados el 28/10. Los $80.000 programados para el 28/11 se contabilizan en PV y su ejecución queda pendiente de registro.
+| Paquete | Horas plan | Horas reales al corte | AC | Estado |
+|---------|:----------:|:---------------------:|---:|--------|
 | 1.1.1 | 13 | 28 | $420.000 | Terminado |
 | 1.2.1 | 12 | 10 | $150.000 | Terminado |
 | 8.1.1 | 12 | 20 | $300.000 | Terminado |
@@ -152,28 +149,35 @@ Los porcentajes de esta tabla usan el BAC de $5.773.000 con el que se registró 
 | 8.2.1 | 8 | 27 | $405.000 | Terminado |
 | 2.3.1 | 16 | 18 | $270.000 | Terminado |
 | 2.2.1 | 10 | 10 | $150.000 | Terminado |
-| 3.1.1 | 14 | 19 | $285.000 | Terminado |
+| 3.1.1 | 14 | 24 | $360.000 | Terminado |
 | 7.1.1 | 8 | 10 | $150.000 | Terminado |
+| 8.4.1 | 10 | 7 | $105.000 | Terminado |
+| 3.2.1 | 14 | 6 | $90.000 | Terminado |
+| 3.3.1 | 14 | 10 | $150.000 | Terminado |
+| 4.1.1 | 18 | 9 | $135.000 | Terminado |
+| 4.2.1 | 12 | Pendiente | — | En curso |
+| 4.2.2 | 12 | 3 | $45.000 | En curso |
+| 5.1.1 | 12 | 3 | $45.000 | En curso |
 | 6.1.1 | 10 | 6 | $90.000 | En revisión |
-| 8.4.1 | 10 | 7 | $105.000 | En curso |
-| **Mano de obra** | **123** | **166** | **$2.490.000** | |
+| 8.5.1 | 10 | 5 | $75.000 | Despliegue interno |
+| **Mano de obra parcial** | **215** | **207** | **$3.105.000** | |
 | Claude Code (1.er pago) | | | $80.000 | |
-| **Total** | | | **$2.570.000** | |
+| **AC parcial** | | | **$3.185.000** | |
 
-De las 166 h, 153 corresponden a los 9 paquetes terminados (103 h planificadas) y 13 a los dos que aún no terminan, que por la regla 0/100 todavía no suman valor ganado. El 23/11 se registró la aprobación de 52 h extra trabajadas al corte. El ahorro de 2 h en 1.2.1 deja una desviación neta de 50 h ($750.000) en los paquetes terminados. El mayor excedente viene de 8.2.1 (+19 h), 1.1.1 (+15 h) y 8.1.1 (+8 h). Ver [Presupuesto](Presupuesto%20Appresso.md), sección 7.1.
+Para 4.2.2 y 5.1.1 se imputaron 3 h por paquete, un tercio de las horas de referencia. En 6.1.1 se conservaron las 6 h del acumulado publicado al 21/11. El AC y los indicadores derivados quedan provisionales mientras se concilian las horas de 4.2.1.
 
 ### 4.2 Variaciones e índices
 
 Las variaciones dicen **cuánto**, en términos absolutos. Los índices dicen **qué tan grave**, y permiten comparar entre semanas y entre proyectos. Por debajo de 1, el proyecto va peor de lo previsto.
 
-| Métrica | Fórmula | Lectura | Corte 21/11 |
+| Métrica | Fórmula | Lectura | Corte 28/11 |
 |---------|---------|---------|-------------|
-| Variación de cronograma (SV) | EV − PV | Negativa: se hizo menos de lo previsto | $1.625.000 − $2.465.000 = **−$840.000** |
-| Variación de costo (CV) | EV − AC | Negativa: se gastó más de lo que vale lo hecho | $1.625.000 − $2.570.000 = **−$945.000** |
-| Índice de cronograma (SPI) | EV / PV | Menor que 1: se avanza a menos del ritmo planificado | 1.625 / 2.465 = **0,66** |
-| Índice de costo (CPI) | EV / AC | Menor que 1: se gasta más de lo que vale lo hecho | 1.625 / 2.570 = **0,63** |
+| Variación de cronograma (SV) | EV − PV | Negativa: se hizo menos de lo previsto | $2.465.000 − $4.225.000 = **−$1.760.000** |
+| Variación de costo (CV) | EV − AC | Negativa: se gastó más de lo que vale lo hecho | $2.465.000 − $3.185.000 = **−$720.000** (parcial) |
+| Índice de cronograma (SPI) | EV / PV | Menor que 1: se avanza a menos del ritmo planificado | 2.465 / 4.225 = **0,58** |
+| Índice de costo (CPI) | EV / AC | Menor que 1: se gasta más de lo que vale lo hecho | 2.465 / 3.185 = **0,77** (provisional) |
 
-Un SPI de 0,66 dice que se avanza al 66 % del ritmo planificado. Un CPI de 0,63 dice que cada peso gastado ha producido 63 centavos de valor ganado.
+En S5 se reconoció alrededor del 58 % del valor planificado al corte. Con el costo computado se ganaron 77 centavos de valor por cada peso gastado.
 
 **Reglas de interpretación**
 
@@ -190,8 +194,9 @@ Un SPI de 0,66 dice que se avanza al 66 % del ritmo planificado. Un CPI de 0,63 
 | S2 (07/11) | $455.000 − $1.295.000 = **−$840.000** | Atrasado | $455.000 − $680.000 = **−$225.000** | Sobre presupuesto |
 | S3 (14/11) | $785.000 − $2.195.000 = **−$1.410.000** | Atrasado | $785.000 − $1.805.000 = **−$1.020.000** | Sobre presupuesto |
 | S4 (21/11) | $1.625.000 − $2.465.000 = **−$840.000** | Atrasado | $1.625.000 − $2.570.000 = **−$945.000** | Sobre presupuesto |
+| S5 (28/11) | $2.465.000 − $4.225.000 = **−$1.760.000** | Atrasado | $2.465.000 − $3.185.000 = **−$720.000** | Sobre presupuesto (parcial) |
 
-En los cuatro cortes ambas variaciones son negativas: el proyecto está atrasado y sobre presupuesto. En S4 el atraso bajó por primera vez (de −$1.410.000 a −$840.000) y el sobrecosto se redujo frente a S3 (de −$1.020.000 a −$945.000). El AC de S3 (115 h) incluye 20 h anotadas después de su corte. Con las 95 h registradas en ese momento, su CV era −$720.000 y su CPI, 0,52.
+En S5 el atraso aumentó de −$840.000 a −$1.760.000, aunque se cerraron cuatro paquetes. La desviación de costo con el esfuerzo disponible es −$720.000. El AC de S3 (115 h) incluye 20 h anotadas después de su corte. Con las 95 h registradas en ese momento, su CV era −$720.000 y su CPI, 0,52.
 
 **Semáforo RAG para SPI y CPI**
 
@@ -211,8 +216,9 @@ En proyectos reales se usan umbrales de color para alertar rápidamente. Los ín
 | S2 (07/11) | 0,35 | 🔴 | 0,67 | 🔴 |
 | S3 (14/11) | 0,36 | 🔴 | 0,43 | 🔴 |
 | S4 (21/11) | 0,66 | 🔴 | 0,63 | 🔴 |
+| S5 (28/11) | 0,58 | 🔴 | 0,77 (provisional) | 🔴 |
 
-Los dos índices están en **rojo** en los cuatro cortes, aunque en S4 ambos mejoraron frente a S3. Por la regla del semáforo, la acción es una intervención inmediata.
+Ambos índices siguen en **rojo**. Frente a S4, el SPI bajó de 0,66 a 0,58 y el CPI con las horas imputadas pasó de 0,63 a 0,77.
 
 ### 4.3 Curva de trabajo acumulado
 
@@ -224,14 +230,14 @@ Eje Y: trabajo acumulado en % del BAC vigente ($5.623.000). La serie conserva lo
 | S2 | 07/11 | 11 | $1.295.000 | 23,0 % | $455.000 | 8,1 % | $680.000 · 12,1 % |
 | S3 | 14/11 | 18 | $2.195.000 | 39,0 % | $785.000 | 14,0 % | $1.805.000 · 32,1 % |
 | S4 | 21/11 | 25 | $2.465.000 | 43,8 % | $1.625.000 | 28,9 % | $2.570.000 · 45,7 % |
-| S5 | 28/11 | 32 | $4.225.000 | 75,1 % |  |  |  |
+| S5 | 28/11 | 32 | $4.225.000 | 75,1 % | $2.465.000 | 43,8 % | $3.185.000 · 56,6 % (parcial) |
 | S6 | 05/12 | 39 | $5.215.000 | 92,7 % |  |  |  |
 | S7 | 12/12 | 46 | $5.623.000 | 100 % |  |  |  |
 | S8 | 19/12 | 53 | $5.623.000 | 100 % |  |  |  |
 
 **Gráfica:** [`metricas-grafico-Appresso.html`](metricas-grafico-Appresso.html) (se abre en el navegador) dibuja las tres curvas, PV, EV y AC, por semana, y una tabla con las variaciones y los índices de cada corte. Sus datos están en un arreglo al inicio del archivo, que se actualiza en cada corte. El AC se dibuja en los cortes que tienen horas reales registradas.
 
-En cada corte se agregan el EV y el AC de la semana. El EV de S1 y S2 es *provisional*, según lo informado por el equipo: en S1 el paquete 1.1.1 aún no estaba terminado (0 h de EV en mano de obra); en S2 ya estaban terminados 1.1.1 y 1.2.1, pero no la arquitectura (8.1.1). Para el AC se registran 18 h acumuladas en S1 y 40 h en S2. Los cortes S1 a S4 incluyen los $80.000 de Claude Code pagados el 28/10. En S5 el PV suma el segundo pago programado para el 28/11 y en S7 suma el dominio.
+En cada corte se agregan el EV y el AC de la semana. El EV de S1 y S2 es *provisional*, según lo informado por el equipo: en S1 el paquete 1.1.1 aún no estaba terminado (0 h de EV en mano de obra); en S2 ya estaban terminados 1.1.1 y 1.2.1, pero no la arquitectura (8.1.1). Para el AC se registran 18 h acumuladas en S1 y 40 h en S2. Los cortes S1 a S4 incluyen los $80.000 de Claude Code pagados el 28/10. El segundo pago de Claude Code se incluye en PV. El EV y el AC usan únicamente los pagos registrados. En S7 el PV suma el dominio.
 
 ### 4.4 Cómo se actualiza
 
@@ -257,21 +263,17 @@ Con lo ocurrido hasta el corte se estima cómo terminará el proyecto en **costo
 **Escenario A: el rendimiento actual se mantiene.** EAC = BAC / CPI.
 **Escenario B: lo ocurrido fue una anomalía y lo que falta sale según el plan.** EAC = AC + (BAC − EV).
 
-Pronóstico con la línea base de CC-03 y la ejecución al 21/11/2026 (BAC $5.623.000, EV $1.625.000, AC $2.570.000, CPI 0,63). Para las fórmulas se usa el índice sin redondear.
+Pronóstico al **28/11/2026** con el BAC de CC-03 y el AC parcial publicado en el corte. Se usa el CPI sin redondear.
 
 | Métrica | Escenario A | Escenario B |
 |---------|:-----------:|:-----------:|
-| **EAC** | ≈ $8.893.000 | $6.568.000 |
-| **ETC** (EAC − AC) | ≈ $6.323.000 | $3.998.000 |
-| **VAC** (BAC − EAC) | ≈ −$3.270.000 | −$945.000 |
-| **TCPI** | 1,31 | 1,00 |
+| **EAC** | ≈ $7.265.000 | $6.343.000 |
+| **ETC** (EAC − AC) | ≈ $4.080.000 | $3.158.000 |
+| **VAC** (BAC − EAC) | ≈ −$1.642.000 | −$720.000 |
 
-- **TCPI (1,31):** para terminar dentro del BAC habría que rendir un 31 % mejor que lo presupuestado de aquí en adelante, cuando hasta hoy se rinde al 63 %. Con ese rendimiento no es alcanzable. Un TCPI mayor que 1 indica que el BAC está en riesgo, y el escenario B lo trata como si el rendimiento volviera al plan (TCPI = 1,00).
-- **El escenario A es pesimista:** el CPI sale de 9 paquetes terminados, y dos concentran la mayor parte del exceso: 8.2.1 costó 27 h contra 8 planificadas y 1.1.1, 28 h contra 13.
-- **El escenario B es optimista:** el CPI mejoró en S4 (de 0,43 a 0,63), pero sigue lejos de 1.
-- **El resultado probable queda entre los dos.** Se reportan ambos para mostrar el rango.
-- **Horas extra:** la aprobación registrada para S4 ya está reflejada en el seguimiento del AC. La aplicación a la reserva se registra por separado del BAC. Ver [Presupuesto](Presupuesto%20Appresso.md), sección 7.
-- Cada pronóstico se recalcula en cada corte con el CPI y el AC acumulados.
+- **TCPI para terminar dentro del BAC.** 1,30. Es el rendimiento que exigiría el trabajo restante para ajustarse al presupuesto vigente.
+- **Lectura.** El escenario A mantiene el rendimiento acumulado. El B supone que el esfuerzo restante cuesta lo previsto. Son escenarios de costo a partir del corte, con la reserva y las respuestas a riesgos en líneas aparte. El AC, el CV, el CPI y los pronósticos son provisionales. El costo pendiente de 4.2.1 todavía no está incluido.
+- **Horas extra.** La aprobación correspondiente a S4 permanece registrada en el [Presupuesto](Presupuesto%20Appresso.md). La nueva ejecución alimenta el AC y la conciliación de la reserva se sigue por separado.
 
 ---
 
@@ -287,11 +289,13 @@ Se relacionan por la **Ley de Little**: tiempo de ciclo = trabajo en curso ÷ ri
 
 **Se incluye en el tablero:** trabajo en curso, medido en paquetes (después, en subtareas de Jira). El ritmo y el tiempo de ciclo se calculan con las fechas de Jira cuando haya datos suficientes.
 
-| Dato | Corte 21/11 |
-|------|-------------|
-| Paquetes en curso | **2** (6.1.1, en revisión, y 8.4.1) |
-| Paquetes terminados desde el 28/10 | 9 (1.1.1, 1.2.1, 8.1.1, 2.1.1, 8.2.1, 2.3.1, 2.2.1, 3.1.1 y 7.1.1), en 25 días |
-| Paquetes terminados en la semana | 5 en S4 |
+| Dato | Corte 21/11 | Corte 28/11 |
+|------|-------------|-------------|
+| Paquetes funcionales en curso | **2** (6.1.1 y 8.4.1) | **4** (4.2.1, 4.2.2, 5.1.1 y 6.1.1) |
+| Paquetes terminados desde el 28/10 | 9 | **13 de 30** |
+| Paquetes terminados en la semana | 5 en S4 | **4 en S5** |
+
+El despliegue interno se sigue como actividad adelantada de CC-03. La entrega de producción de 8.5.1 permanece pendiente.
 
 *Provisional.* Varios de los terminados en S4 venían de semanas anteriores, así que el ritmo y el tiempo de ciclo todavía no son confiables.
 
@@ -330,18 +334,20 @@ Se cuenta como defecto lo que una revisión de código, una prueba o el piloto e
 
 El 21/11 se aprobó iniciar despliegues internos continuos del backend en Render con base de datos en Neon. Al contar con ejecuciones registradas, se podrá medir la frecuencia, el tiempo entre el cambio y el despliegue interno, la proporción de fallos y el tiempo de restauración de ese entorno. Las métricas de producción se registrarán por separado desde la publicación de la v1.0.
 
+El 25/11 se reportó un arranque local del backend conectado a Neon. Al corte, el registro del entorno interno aún tenía pendiente Render, así que las métricas DORA siguen sin datos de un despliegue completo.
+
 ---
 
 ## 8. Tablero
 
 Un grupo de cada tipo, para que optimizar una dimensión no destruya otra.
 
-| Grupo | Métrica | Corte 21/11/2026 |
+| Grupo | Métrica | Corte 28/11/2026 |
 |-------|---------|------------------|
-| Avance | SPI | **0,66** 🔴 (EV $1.625.000 / PV $2.465.000) |
-| Costo o esfuerzo | CPI | **0,63** 🔴 (EV $1.625.000 / AC $2.570.000) |
-| Flujo | Trabajo en curso | **2** paquetes (6.1.1 y 8.4.1) |
-| Calidad | Defectos encontrados por entrega (después, defectos que llegan al usuario) | 5 en 8.2.1; las entregas de S4 están por registrar |
+| Avance | SPI | **0,58** 🔴 (EV $2.465.000 / PV $4.225.000) |
+| Costo o esfuerzo | CPI | **0,77** 🔴 (EV $2.465.000 / AC parcial $3.185.000) |
+| Flujo | Trabajo en curso | **4** paquetes funcionales y una actividad de despliegue interno adelantada |
+| Calidad | Defectos encontrados por entrega | 5 en 8.2.1. Sin conteo consolidado para S4 y S5 |
 
 ---
 
@@ -382,6 +388,8 @@ El tablero (sección 8) se revisa **cada semana, en una reunión de seguimiento*
 
 - Anotar las horas antes de cada corte. En S3 se registraron 20 h después del corte.
 - Confirmar la compra y la fecha de pago del dominio. Incorporar el gasto en EV y AC cuando se incurra.
-- Registrar los defectos encontrados en las entregas de S4 (sección 6.1).
+- Consolidar los defectos de las entregas de S4 y S5 (sección 6.1).
+- Conciliar las horas anteriores al corte de 4.2.1 e incorporarlas en la reconstrucción de S5.
+- Registrar la ejecución del segundo pago de Claude Code.
 - Registrar la evidencia de los primeros despliegues internos y, cuando haya datos, medir su desempeño en la sección 7.
 - Continuar el seguimiento semanal y registrar las decisiones en el [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md).

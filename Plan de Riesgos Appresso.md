@@ -1,6 +1,6 @@
 # PLAN DE RIESGOS — APPRESSO
 
-> **Estado:** borrador v0.3 (3 de noviembre de 2026). Evaluación inicial. Método de evaluación revisado el 17/11/2026. El [seguimiento](Seguimiento%20de%20Riesgos%20Appresso.md) recoge la evaluación y las respuestas vigentes tras CC-03, incluido el despliegue continuo interno, y los riesgos R-13 a R-16 (agregados el 12/11), que no están en este plan.
+> **Estado:** borrador v0.4 (3 de diciembre de 2026). Incorpora acciones preventivas para el último sprint. El [seguimiento](Seguimiento%20de%20Riesgos%20Appresso.md) contiene los estados, las valoraciones vigentes y los riesgos R-13 a R-16.
 > **Responsable:** Felipe Salcedo (entregable 1.2.1 — Plan temporal, económico y de riesgos).
 
 ## 1. Cómo se redactan los riesgos
@@ -26,6 +26,8 @@ lo que provocaría    [efecto sobre el proyecto]
 ---
 
 ## 2. Riesgos de gestión y del entorno
+
+Los enunciados de las secciones 2 y 3 documentan la evaluación inicial. Para el estado actual y las decisiones de seguimiento, consultar el registro vigente. La sección 5.6 concreta las verificaciones preventivas del último sprint. [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md#2-registro-de-riesgos)
 
 ### R-01 — Plazo de la ruta crítica frente a la fecha de entrega
 
@@ -137,7 +139,7 @@ Valorar la consecuencia si ocurre el evento. Si afecta varios objetivos, usar el
 
 ### 4.3 Matriz de nivel de riesgo (P × I)
 
-Cada celda muestra el color del nivel y los riesgos ubicados en ella. El nivel de un riesgo es el producto de su probabilidad por su impacto.
+Cada celda muestra el color del nivel y los riesgos ubicados en ella en la evaluación inicial. El nivel de un riesgo es el producto de su probabilidad por su impacto.
 
 | P \ I | 1 Muy bajo | 2 Bajo | 3 Medio | 4 Alto | 5 Muy alto |
 |:-----:|:----------:|:------:|:-------:|:------:|:----------:|
@@ -224,3 +226,16 @@ La comparación inicial arroja un ahorro teórico de 54,9 h bajo sus supuestos. 
 ### 5.5 Reserva de contingencia
 
 El ejercicio inicial estimó 133,5 h de exposición residual y 96 h de respuestas. El [presupuesto](Presupuesto%20Appresso.md#5-reserva-de-contingencia) conserva esas cifras como antecedente y el [seguimiento](Seguimiento%20de%20Riesgos%20Appresso.md) recoge los datos necesarios para actualizar la estimación vigente.
+
+### 5.6 Acciones preventivas del último sprint
+
+Tras CC-03, la ruta crítica planificada es de 46 días y la entrega del curso sigue fijada para el 15/12/2026. Para revisar el avance se toma el corte del 28/11 (S5) como último corte documentado. [Cronograma](cronograma-Appresso.md) · [Seguimiento del corte](Seguimiento%20de%20Riesgos%20Appresso.md#312-seguimiento-de-los-cortes-s3-a-s5)
+
+- **R-01, R-04 y R-05 · Ruta crítica, caja y pruebas.** Priorizar 6.3.1 y luego 6.3.2 para habilitar el cierre de caja de 6.5.1. Bolaños y Stiven verifican cada entrega con pruebas de saldos separados, doble confirmación, decisiones de retiro y trazabilidad. El equipo adjunta la evidencia antes de solicitar revisión. Felipe revisa el avance y el informe de cobertura con David. Escalar si un paquete de caja acumula más de un día de retraso, falla una prueba de saldos o la lógica crítica queda por debajo del 70 % de cobertura.
+- **R-08 · QR del establecimiento.** Felipe coordina con el patrocinador la obtención y validación del QR de recepción antes de probar 6.2.1. Registrar si falta el QR o si el escaneo apunta a una cuenta distinta.
+- **R-06 y R-11 · Red y sincronización.** Verificar en dispositivos reales el aviso de comanda lista de 5.2.1 en menos de 3 s y la reconexión. Registrar dispositivo, red y tiempos. Repetir en el Wi-Fi de CaffeBar para el piloto y escalar si falla la reconexión o se incumple el umbral aplicable.
+- **R-16 · Notificaciones de retiro.** Felipe coordina la confirmación del responsable técnico y la prueba temprana con Firebase Cloud Messaging. Verificar la entrega con la app cerrada en ≤ 5 s y al recuperar conexión. Escalar si falta el prototipo al iniciar 6.3.2, si el aviso supera el umbral o si falla con la app cerrada.
+- **R-09 y R-15 · Alcance de la consulta de puntos.** Avanzar con la consulta interna de 7.2.2 y revisar con el equipo y el patrocinador si «Mis puntos» sigue en la v1.0. Si se aprueba un cambio, registrar la decisión y actualizar la EDT, los requisitos y las pruebas afectadas.
+- **R-12 y R-14 · Entorno interno.** Usar los despliegues internos con Render y Neon aprobados en CC-03 para validar los entregables. Al corte consta el arranque local contra Neon del 25/11 y faltaba evidencia de la ejecución en Render. Registrar commit, resultado de arranque, HTTPS, conexión a PostgreSQL y tiempos de la primera petición tras inactividad. La publicación de producción corresponde a 8.5.1.
+
+Los responsables y disparadores de cada riesgo se revisan en la reunión de seguimiento. Allí se registran la evidencia, los incumplimientos y las decisiones que afecten la fecha, el alcance o la reserva. [Respuestas vigentes](Seguimiento%20de%20Riesgos%20Appresso.md#3-respuesta-a-cada-riesgo) · [Verificaciones de calidad](Plan%20de%20Calidad%20Appresso.md#31-verificaciones-del-último-sprint)

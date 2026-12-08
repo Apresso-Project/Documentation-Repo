@@ -1,6 +1,6 @@
 # SEGUIMIENTO DE RIESGOS — APPRESSO
 
-> **Última actualización:** 23 de noviembre de 2026 (corte del 21/11 y decisiones CC-03)
+> **Última actualización:** 2 de diciembre de 2026 (reconstrucción del corte del 28/11, S5)
 > **Responsable del registro:** Felipe Salcedo (gerente del proyecto)
 > **Fuentes:** [Plan de Riesgos Appresso](Plan%20de%20Riesgos%20Appresso.md) (enunciados, escala y costo esperado), [Métricas del Proyecto](Métricas%20de%20Proyecto%20Appresso.md) y [Registro de Horas](Registro%20de%20Horas%20Appresso.md) (evidencia del corte), y [Presupuesto](Presupuesto%20Appresso.md) (costos y aprobaciones).
 
@@ -114,22 +114,30 @@ Además, **la fecha de entrega del curso cambia al 15/12/2026** (antes 17/12). C
 - El déficit baja, pero no desaparece: el plan solo cierra si el equipo rinde mejor que hasta ahora (la tasa de avance real, SPI 0,36, no lo permite).
 - El déficit de 10 días corresponde a la proyección del corte del 12/11 con el calendario revisado. La sección 3.1.2 registra el recálculo al 21/11.
 
-### 3.1.2 Seguimiento al corte del 21/11/2026
+### 3.1.2 Seguimiento de los cortes S3 a S5
 
-| Indicador | S3 (14/11) | S4 (21/11) |
-|-----------|-----------:|-----------:|
-| Valor planificado (PV) | $2.195.000 | $2.465.000 |
-| Valor ganado (EV) | $785.000 | $1.625.000 |
-| Costo real (AC) | $1.805.000 | $2.570.000 |
-| Variación de cronograma (SV) | −$1.410.000 | −$840.000 |
-| Variación de costo (CV) | −$1.020.000 | −$945.000 |
-| SPI | 0,36 🔴 | 0,66 🔴 |
-| CPI | 0,43 🔴 | 0,63 🔴 |
+| Indicador | S3 (14/11) | S4 (21/11) | S5 (28/11) |
+|-----------|-----------:|-----------:| -----------: |
+| Valor planificado (PV) | $2.195.000 | $2.465.000 | $4.225.000 |
+| Valor ganado (EV) | $785.000 | $1.625.000 | $2.465.000 |
+| Costo real (AC) | $1.805.000 | $2.570.000 | $3.185.000 (parcial) |
+| Variación de cronograma (SV) | −$1.410.000 | −$840.000 | −$1.760.000 |
+| Variación de costo (CV) | −$1.020.000 | −$945.000 | −$720.000 |
+| SPI | 0,36 🔴 | 0,66 🔴 | 0,58 🔴 |
+| CPI | 0,43 🔴 | 0,63 🔴 | 0,77 🔴 |
 
 - **R-01 y R-09.** En S4 se cerraron cinco paquetes y quedaron nueve terminados en total. La ruta crítica tiene 14 de sus 49 días de duración planificada cubiertos por paquetes terminados (8.1.1, 2.1.1, 2.3.1 y 3.1.1). Quedan 35 días de duración planificada para paquetes críticos sin cerrar frente a 24 días disponibles del 22/11 al 15/12. El déficit es de **11 días** con este cálculo. Si se dedica la duración completa del plan a cada paquete crítico sin cerrar, la fecha de este escenario es el **26/12/2026**. 6.1.1 está en revisión y su esfuerzo restante puede ser menor a su duración completa. Este cálculo corresponde a la línea base anterior al recorte. La sección 3.1.3 muestra el efecto de la decisión del 21/11.
 - **R-02 y R-13.** En S4 se registraron 51 h. Felipe y Diego Gómez aportaron 23 h de ese corte y 112 de las 166 h acumuladas. El trabajo de S4 quedó más repartido. Sigue pendiente verificar el cumplimiento de la dedicación prevista y acordar suplentes para los trabajos críticos.
 - **R-05 y R-11.** El tablero conserva el registro de cinco defectos detectados en la revisión de 8.2.1. Siguen pendientes el conteo de las entregas de S4 y la evidencia de las pruebas de latencia y reconexión en dispositivos reales para R-11.
 - **Decisiones de costo registradas el 23/11.** Se aprobaron 52 h extra trabajadas al corte. El ahorro de 2 h en 1.2.1 deja una desviación neta de 50 h ($750.000) en los paquetes terminados, ya incluida en el AC. Se confirmaron las fechas de Claude Code: $80.000 pagados el 28/10 y $80.000 programados para el 28/11. La conciliación por riesgo y el uso de la reserva continúan pendientes de registro. Ver [Presupuesto](Presupuesto%20Appresso.md), sección 7.1.
+
+**Lectura del corte del 28/11.**
+
+- **R-01 y R-09.** Quedaron terminados 13 paquetes. La ruta crítica tiene cerrados 23 de sus 46 días de duración planificada. Si los paquetes críticos abiertos consumieran toda su duración original, quedarían 23 días frente a 17 disponibles hasta el 15/12. El déficit de ese escenario es de 6 días y su fin sería el 21/12. El avance parcial de 6.1.1 puede reducir su duración restante.
+- **R-02 y R-13.** Hay cuatro paquetes funcionales en curso al corte. Falta conciliar el esfuerzo de 4.2.1.
+- **R-05 y R-11.** Se mantiene pendiente consolidar los defectos de las entregas y completar la evidencia en dispositivos reales.
+- **R-12 y R-14.** Se registraron 5 h de despliegue interno y un arranque local contra Neon el 25/11. Al corte aún faltaba evidencia de ejecución completa en Render.
+- **Costo.** El AC, el CV, el CPI y los pronósticos son provisionales. El costo pendiente de 4.2.1 todavía no está incluido. Las cifras y las imputaciones están en [Métricas](Métricas%20de%20Proyecto%20Appresso.md) y [Presupuesto](Presupuesto%20Appresso.md).
 
 ### 3.1.3 Decisiones de la reunión de control del 21/11/2026
 
