@@ -48,8 +48,8 @@ const D = [
   {s:'S2', corte:'07/11', pv:1295000, ev:455000, ac:680000},   // EV: 1.1.1 y 1.2.1. AC: 40 h acumuladas + Claude Code
   {s:'S3', corte:'14/11', pv:2195000, ev:785000, ac:1805000},  // AC: 115 h registradas (20 h anotadas después del corte) + Claude Code
   {s:'S4', corte:'21/11', pv:2465000, ev:1625000, ac:2570000}, // 9 paquetes terminados (103 h). AC: 166 h registradas + Claude Code
-  {s:'S5', corte:'28/11', pv:4225000, ev:2465000, ac:3185000, parcial:true}, // Corte reconstruido de S5
-  {s:'S6', corte:'05/12', pv:5215000, ev:null,   ac:null},
+  {s:'S5', corte:'28/11', pv:4225000, ev:3155000, ac:3575000}, // 233 h registradas y primer pago de Claude Code
+  {s:'S6', corte:'05/12', pv:5215000, ev:3635000, ac:3875000, parcial:true}, // 253 h registradas y primer pago de Claude Code
   {s:'S7', corte:'12/12', pv:5623000, ev:null,   ac:null},     // incluye el dominio
   {s:'S8', corte:'19/12', pv:5623000, ev:null,   ac:null},
 ];
@@ -132,7 +132,7 @@ function tabla() {
   });
   t.innerHTML = h;
   document.getElementById('nota').textContent =
-    'Los porcentajes usan el BAC de CC-03. Se conservan S1 a S4. S5 usa la reconstrucción del corte con el trabajo realizado al 28/11. El AC de S5 excluye las horas previas pendientes de 4.2.1. El segundo pago de Claude Code se incluye en PV. El EV y el AC usan únicamente los pagos registrados.';
+    'Los porcentajes usan el BAC de CC-03. S5 y S6 incorporan los cierres y las horas confirmados. El AC parcial de S6 usa 253 horas registradas y el primer pago de Claude Code. Faltan horas de paquetes terminados y en revisión. La segunda mensualidad y el dominio quedaron como importes planificados que no se gastaron.';
 }
 
 dibujar();

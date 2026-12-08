@@ -1,6 +1,6 @@
 # PRESUPUESTO — APPRESSO
 
-> **Estado:** borrador v0.6. Incorpora el seguimiento de costos del 28/11 y el cambio CC-03 aprobado el 21/11/2026. Se actualiza la línea base de costo por el recorte. Las respuestas a riesgos, la reserva y el costo presupuestal total siguen en conciliación.
+> **Estado:** borrador v0.8. Incorpora el corte S6 (05/12/2026), la reconstrucción de S5 y el costo directo incurrido. El costo real de S6 es parcial y la reserva sigue en conciliación.
 > **Responsable:** Felipe Salcedo (entregable 1.2.1 — Plan temporal, económico y de riesgos).
 > **Moneda:** pesos colombianos (COP).
 > **Fuentes:** [Cronograma](cronograma-Appresso.md) (horas por entregable), [Métricas del Proyecto](Métricas%20de%20Proyecto%20Appresso.md) y [Registro de Horas](Registro%20de%20Horas%20Appresso.md) (costo real), [Plan de Riesgos](Plan%20de%20Riesgos%20Appresso.md) (estimación inicial) y [Seguimiento de Riesgos](Seguimiento%20de%20Riesgos%20Appresso.md) (respuestas y exposición vigentes).
@@ -11,14 +11,14 @@
 
 | Supuesto | Valor | Observación |
 |----------|:-----:|-------------|
-| Tarifa única por hora-persona | **$15.000** | Referencia para un desarrollador junior en Colombia. Es la misma para todo el equipo, incluido el gerente y el tester. |
+| Tarifa única por hora-persona | **$15.000** | Tarifa de referencia aplicada a las horas registradas de todos los integrantes. |
 | Horas por entregable | Las del cronograma | Se toma el esfuerzo (h) de cada entregable. Total vigente: **361 h** (CC-03). |
-| Hosting: backend en Render y base de datos en Neon | **$0** | Planes gratuitos elegidos el 10/11/2026. El 21/11 se aprobó utilizarlos para los despliegues internos continuos. Si la configuración requiere gastos adicionales, se registran y se validan en R-12 o R-14. |
-| Dominio | USD 12 al año | Dominio .com. Si se prefiere .co, el valor es mayor. |
-| Claude Code | USD 20 al mes (plan Pro), 2 meses | Una sola licencia a cargo del gerente. Primer pago realizado el **28/10/2026** y segundo pago programado para el **28/11/2026**. Ambas fechas están confirmadas. |
+| Hosting: backend en Render y base de datos en Neon | **$0** | El despliegue se adelantó (R-11 cerrado). Para la entrega del curso se mantienen los planes gratuitos y se acepta su posible suspensión por inactividad (R-13). |
+| Dominio | USD 12 al año en la línea base | Se usaron las direcciones de los servicios gratuitos. El costo incurrido fue $0. |
+| Claude Code | USD 20 al mes (plan Pro), 2 meses planificados | Se realizó un único pago de **$80.000 el 28/10/2026**. No hubo renovación. |
 | Certificado HTTPS | $0 | Incluido en el hosting (por confirmar en Render). |
 | Tasa de cambio | $4.000 por USD | Referencia; actualizar con la tasa del día de la compra. |
-| Reserva para costos directos | 25 % | Cubre costos directos no previstos, como pasar a un plan de pago si los gratuitos no bastan (R-12, R-14). |
+| Reserva para costos directos | 25 % | Previsión de la estimación inicial para costos directos imprevistos. |
 
 ---
 
@@ -128,24 +128,26 @@ Referencia histórica de la sección 5.4 del plan. La estimación vigente se deb
 |:------:|-----------|:-----:|------:|
 | R-01 | Recalcular el cronograma, paralelizar y escalar | 32 | $480.000 |
 | R-02 | Calendario de parciales y reasignación de trabajo | 12 | $180.000 |
-| R-10 | Tutorial dirigido de Spring Boot y revisión de código | 16 | $240.000 |
-| R-11 | Prototipo de STOMP/SockJS y prueba de latencia | 16 | $240.000 |
-| R-12 | Elección del hosting y despliegue de prueba temprano | 20 | $300.000 |
+| R-09 | Tutorial dirigido de Spring Boot y revisión de código | 16 | $240.000 |
+| R-10 | Prototipo de STOMP/SockJS y prueba de latencia | 16 | $240.000 |
+| R-11 | Elección del hosting y despliegue de prueba temprano | 20 | $300.000 |
 | | **Total** | **96** | **$1.440.000** |
 
 ---
 
 ## 4. Costos directos (no son horas de trabajo)
 
-Entran en la línea base de costo (BAC) junto con la mano de obra. Se pagan en pesos, no en horas, y se consideran ganados cuando se incurren.
+Los importes planificados entran en la línea base de costo (BAC) junto con la mano de obra. El EV y el AC incluyen los gastos efectivamente incurridos.
 
-| Concepto | Cálculo | Costo |
-|----------|---------|------:|
-| Hosting (Render + Neon, planes gratuitos) | Gratuito | $0 |
-| Dominio | USD 12 × $4.000. Compra planificada para el 11/12, pendiente de confirmar | $48.000 |
-| Certificado HTTPS | Incluido en el hosting | $0 |
-| Claude Code (plan Pro, 1 licencia) | USD 20 × 2 meses × $4.000. Al corte del 21/11 se registra el pago de $80.000 del 28/10. El segundo está programado para el 28/11 | $160.000 |
-| | **Total** | **$208.000** |
+| Concepto | Base del cálculo | Costo planificado | Costo incurrido |
+|----------|------------------|------------------:|----------------:|
+| Hosting (Render + Neon, planes gratuitos) | Planes gratuitos utilizados | $0 | $0 |
+| Dominio | USD 12 × $4.000. Se usaron las direcciones de los servicios gratuitos | $48.000 | $0 |
+| Certificado HTTPS | Incluido en el hosting | $0 | $0 |
+| Claude Code (plan Pro, 1 licencia) | USD 20 × 2 meses × $4.000 en el plan. Un pago realizado el 28/10 | $160.000 | $80.000 |
+| | **Total** | **$208.000** | **$80.000** |
+
+La diferencia de **$128.000** corresponde al dominio y a la segunda mensualidad que se evitaron en la ejecución.
 
 ---
 
@@ -176,27 +178,27 @@ El cálculo inicial combinó la exposición residual estimada de los cinco riesg
 - **Reserva de gestión:** no se incluye. Los imprevistos que no estén en el plan de riesgos requieren una decisión del patrocinador.
 - **Sensibilidad a la tarifa del cálculo de referencia:** cada $1.000 de cambio en la tarifa por hora cambia el presupuesto en $590.500, porque las horas son 590,5 h (los costos directos no dependen de la tarifa).
 - **Línea base de costo para las métricas (BAC):** 361 h de entregables ($5.415.000) + costos directos ($208.000) = **$5.623.000**. CC-03 reduce el BAC anterior de $5.773.000 en $150.000. Las respuestas a riesgos y la reserva siguen fuera del BAC.
-- **Actualización pendiente de cuantificar:** costo de recuperación de R-01, R-02 y R-10, respuestas y exposición residual de los críticos abiertos (R-05, R-11, R-12 y R-13), y gastos directos asociados. El total actualizado queda pendiente de validar y aprobar. El presupuesto de referencia anterior fue $9.267.500. La reducción de $150.000 corresponde al recorte de 10 h, con los importes iniciales de riesgos y reserva sujetos a conciliación.
+- **Actualización pendiente de cuantificar:** costos de recuperación de R-01, R-02 y R-09, costos de respuesta incurridos en R-10 y R-11, y exposición residual de los críticos abiertos R-05 y R-12. El total actualizado queda pendiente de validar y aprobar. El presupuesto de referencia anterior fue $9.267.500. La reducción de $150.000 corresponde al recorte de 10 h. Ver la [conciliación de riesgos](Seguimiento%20de%20Riesgos%20Appresso.md#conciliación-de-exposición-y-respuesta).
 
-### 6.1 Seguimiento de costos al 28/11/2026
+### 6.1 Seguimiento de costos al 05/12/2026 (S6)
 
 | Indicador | Mano de obra | Costos directos | Total |
 |-----------|:------------:|----------------:|------:|
-| Valor planificado (PV) | 271 h · $4.065.000 | $160.000 | **$4.225.000** |
-| Valor ganado (EV) | 159 h · $2.385.000 | $80.000 | **$2.465.000** |
-| AC parcial | 207 h · $3.105.000 | $80.000 | **$3.185.000** |
+| Valor planificado (PV) | 337 h · $5.055.000 | $160.000 | **$5.215.000** |
+| Valor ganado (EV) | 237 h · $3.555.000 | $80.000 | **$3.635.000** |
+| AC parcial | 253 h registradas · $3.795.000 | $80.000 | **$3.875.000** |
 
-- El costo computado representa **56,6 %** del BAC. El CV es **−$720.000** y el CPI, **0,77**. El AC, el CV, el CPI y los pronósticos son provisionales. El costo pendiente de 4.2.1 todavía no está incluido.
-- Los 13 paquetes terminados acumularon **190 h** frente a **159 h** de plan. La desviación neta en esos paquetes es **31 h ($465.000)**. La aprobación histórica de S4 se conserva en la sección 7.1.
-- Con el trabajo restante al costo planificado el EAC es **$6.343.000**. Al sostener el CPI acumulado es **≈ $7.265.000**. Ver la [reconstrucción y pronósticos](Métricas%20de%20Proyecto%20Appresso.md).
-- Se incluyen los $80.000 pagados el 28/10. Los $80.000 programados para el 28/11 se contabilizan en PV y su ejecución queda pendiente de registro.
+- El costo computado representa **68,9 %** del BAC. El CV es **−$240.000** y el CPI **0,94**, ambos provisionales.
+- Al 28/11, S5 quedó reconstruido con **$3.155.000 de EV** y **$3.575.000 de AC**, correspondientes a 17 paquetes terminados, 233 h registradas y el primer pago de Claude Code. En S6 se cerraron 6.2.1, 6.3.1 y 8.5.1, con **$480.000 de EV adicional**.
+- En S6 siguen pendientes las horas reales de 6.2.1, 6.3.1, 6.3.2, 7.2.1 y 7.2.2. El costo de 8.5.1 incluye las 11 h de S5 y las 6 h de S6.
+- Con el BAC completo de CC-03, el EAC provisional de referencia es **$5.863.000** al costo planificado del trabajo restante o **≈ $5.994.000** si se mantiene el CPI. Para determinar el costo final de la entrega del curso faltan confirmar el alcance entregado y registrar las horas pendientes. Ver los [pronósticos](Métricas%20de%20Proyecto%20Appresso.md#45-pronósticos).
 
 ---
 
 ## 7. Cómo se controla
 
 - **Reserva de contingencia:** solo se gasta cuando un riesgo se materializa (estado *Materializado* en el [seguimiento de riesgos](Seguimiento%20de%20Riesgos%20Appresso.md)). Cada uso aprobado se anota con el riesgo, el paquete, las horas o el gasto directo y la fecha. Si el costo es compartido, se registra una sola vez con todos los riesgos relacionados.
-- **Revisión:** en cada reunión de seguimiento se compara el esfuerzo real con las horas del cronograma. Si un bloque supera su subtotal, se registra como cambio.
+- **Revisión:** en cada reunión de seguimiento se compara el esfuerzo real con las horas del cronograma. Si un bloque supera su subtotal, se registra la desviación. Un cambio de línea base requiere aprobación y registro en Métricas.
 - **Cierre de riesgos:** al cerrar un riesgo, la reserva que le correspondía queda liberada.
 - **Horas extra:** las horas trabajadas por encima del plan de cada paquete se registran en el costo real. Para aplicarlas a la reserva se registra el uso aprobado con el riesgo, el paquete y las horas correspondientes.
 

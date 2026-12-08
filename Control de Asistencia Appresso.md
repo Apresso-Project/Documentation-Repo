@@ -20,7 +20,7 @@
 | ✅ | Asistió al daily                    |
 | ⏰ | Llegó tarde                         |
 | 📝 | No asistió, pero avisó antes        |
-| ❌ | No asistió y no avisó               |
+| ❌ | No asistió y no hay aviso registrado |
 | — | No hubo daily |
 
 ## 3. Asistencia a los dailies
@@ -59,7 +59,7 @@ Hasta el 15/11 los dailies eran de lunes a viernes. Desde el 16/11, por el cambi
 | Vie 04/12 |   |  |  |  |  |  |  |
 | Sáb 05/12 |   |  |  |  |  |  |  |
 | Dom 06/12 |   |  |  |  |  |  |  |
-| Lun 07/12 |   |  |  |  |  |  |  |
+| Lun 07/12 | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | Reunión para finiquitar los detalles de la sustentación del proyecto. |
 | Mar 08/12 |   |  |  |  |  |  | Festivo (Inmaculada Concepción): día de trabajo |
 | Mié 09/12 |   |  |  |  |  |  |  |
 | Jue 10/12 |   |  |  |  |  |  |  |
@@ -84,12 +84,12 @@ Hasta el 15/11 los dailies eran de lunes a viernes. Desde el 16/11, por el cambi
 
 | Persona | Dailies con ✅ | Con ⏰ | Con 📝 | Con ❌ |
 |---------|---------------|--------|--------|--------|
-| Fel |  |  |  |  |
-| Góm |  |  |  |  |
-| Bol |  |  |  |  |
-| Seb |  |  |  |  |
-| Sti |  |  |  |  |
-| Dav |  |  |  |  |
+| Fel | 1 | 0 | 0 | 0 |
+| Góm | 1 | 0 | 0 | 0 |
+| Bol | 1 | 0 | 0 | 0 |
+| Seb | 1 | 0 | 0 | 0 |
+| Sti | 1 | 0 | 0 | 0 |
+| Dav | 0 | 0 | 0 | 1 |
 
 ## 4. Bloqueos y compromisos de los dailies
 
@@ -109,3 +109,4 @@ Cuando alguien diga "estoy bloqueado" o se acuerde algo en el daily. Esto alimen
 |---------|-------|--------|
 | 0.1 | 04/11/2026 | Primera versión: equipo, asistencia del 03/11 al 17/12 y bloqueos. |
 | 0.2 | 17/11/2026 | Fecha de fin corregida a 15/12 (CC-02), registro de la reunión del 16/11, 12 y 13/11 sin daily, calendario de dailies de lunes a domingo desde el 16/11 y resumen del sprint 1. |
+| 0.3 | 08/12/2026 | Registro de la reunión del 07/12 para preparar la sustentación y actualización del resumen del sprint 2. |

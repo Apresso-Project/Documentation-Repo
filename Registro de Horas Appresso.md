@@ -21,12 +21,12 @@
 | S2 | 07/11 | 22 | 40 |
 | S3 | 14/11 | 75 | 115 |
 | S4 | 21/11 | 59 | 174 |
-| S5 | 28/11 | 48 | 222 |
-| S6 | 05/12 | 8 | 230 |
+| S5 | 28/11 | 59 | 233 |
+| S6 | 05/12 | 20 | 253 |
 
 _Las semanas de las horas registradas fueron confirmadas por el gerente el 16/11/2026._
 
-_Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El total actualizado de S3 incluye 20 h anotadas después del corte (12 h en 8.2.1 y 8 h en 2.2.1). Al corte de S4 se registraron 51 h en la semana y 166 h acumuladas. El total actualizado de S4 incorpora 5 h adicionales en 3.1.1 (Productos y categorías) y 3 h adicionales en 6.1.1. La tabla suma lo registrado por semana y el corte reconstruido de S5 usa la imputación documentada en las Métricas de Proyecto._
+_Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El total actualizado de S3 incluye 20 h anotadas después del corte (12 h en 8.2.1 y 8 h en 2.2.1). Al corte de S4 se registraron 51 h en la semana y 166 h acumuladas. El total actualizado de S4 incorpora 5 h adicionales en 3.1.1 (Productos y categorías) y 3 h adicionales en 6.1.1. Las métricas de S5 y S6 usan las horas registradas por semana._
 
 ---
 
@@ -181,10 +181,11 @@ _Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El to
 
 | Nombre    | Semana | Horas |
 | --------- | :----: | :---: |
-| Felipe    |   S5   |   5   |
-| **Total** |        | **5** |
+| Felipe    |   S5   |  11   |
+| Felipe    |   S6   |   6   |
+| **Total** |        | **17** |
 
-_Las 5 h corresponden al despliegue interno adelantado por CC-03, fuera del alcance del despliegue final de producción de 8.5.1. Se incluyen en las horas reales trabajadas._
+_Las 11 h de S5 corresponden al despliegue interno anticipado por CC-03. Las 6 h de S6 corresponden al trabajo de despliegue de 8.5.1, que quedó cerrado en esa semana. Las 17 h se incluyen en el costo real._
 
 ## 4.1.1 — Creación de comandas y mesas
 
@@ -208,14 +209,24 @@ _Las 5 h corresponden al despliegue interno adelantado por CC-03, fuera del alca
 
 | Nombre | Semana | Horas |
 |--------|:------:|------:|
+| Felipe Salcedo | S5 | 5 |
 | Felipe Salcedo | S6 | 2 |
-| **Total** | | **2** |
+| **Total** | | **7** |
 
 ## 4.2.2 — Modificación y cancelación de pedidos
 
-| Nombre      | Semana | Horas |
-| ----------- | :----: | :---: |
-| Diego Bolaños|   S5   |   9   |
-| Felipe Salcedo | S6 | 2 |
-|             |        |       |
-| **Total** | | **11** |
+| Nombre         | Semana | Horas  |
+| -------------- | :----: | :----: |
+| Diego Bolaños  |   S5   |   9    |
+| Felipe Salcedo |   S6   |   2    |
+|                |        |        |
+| **Total**      |        | **11** |
+
+## 5.2.1 — Estados y notificación al mesero
+
+| Nombre        | Semana | Horas |
+| ------------- | :----: | :---: |
+| Diego Bolaños |   S6   |   6   |
+|               |        |       |
+|               |        |       |
+| **Total**     |        | **6** |

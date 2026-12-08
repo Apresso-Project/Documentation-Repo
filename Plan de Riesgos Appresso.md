@@ -1,6 +1,6 @@
 # PLAN DE RIESGOS — APPRESSO
 
-> **Estado:** borrador v0.4 (3 de diciembre de 2026). Incorpora acciones preventivas para el último sprint. El [seguimiento](Seguimiento%20de%20Riesgos%20Appresso.md) contiene los estados, las valoraciones vigentes y los riesgos R-13 a R-16.
+> **Estado:** borrador v0.5 (8 de diciembre de 2026). Registra el adelanto de la entrega, la reasignación de pruebas y las respuestas de privacidad y despliegue. El [seguimiento](Seguimiento%20de%20Riesgos%20Appresso.md) contiene los estados, las valoraciones y los riesgos R-12 a R-14.
 > **Responsable:** Felipe Salcedo (entregable 1.2.1 — Plan temporal, económico y de riesgos).
 
 ## 1. Cómo se redactan los riesgos
@@ -21,7 +21,7 @@ lo que provocaría    [efecto sobre el proyecto]
 
 - La causa debe ser un hecho que hoy se pueda comprobar (un documento, una fecha, un número), no una opinión ni algo futuro.
 - El evento debe ser incierto: puede pasar o no. Si ya pasó, es un problema, no un riesgo.
-- El efecto debe tocar un objetivo del proyecto: plazo (15/12/2026), alcance, costo o calidad.
+- El efecto debe afectar un objetivo del proyecto, como el plazo de entrega (08/12/2026), el alcance, el costo o la calidad.
 
 ---
 
@@ -34,6 +34,8 @@ Los enunciados de las secciones 2 y 3 documentan la evaluación inicial. Para el
 **Debido a** que, antes de CC-03, el cronograma calculaba la ruta crítica en 49 días (calendario de lunes a domingo, CC-02) con holgura cero en 14 entregables, y que el desarrollo inició el 28/10/2026 (Sprint 0) y no el 29/09 que usaba el cronograma como día 0,
 **podría ocurrir que** la fecha de fin proyectada de la ruta crítica supere el 15/12/2026,
 **lo que provocaría** que la v1.0 no esté desplegada ni validada en la prueba piloto en la fecha comprometida.
+
+**Actualización al 08/12/2026.** La entrega se adelantó del 15/12 al 08/12. La mitigación consiste en entregar los entregables que el equipo logre completar para esa fecha y registrar los que queden pendientes.
 
 ### R-02 — Disponibilidad del equipo por la carga académica
 
@@ -59,6 +61,8 @@ Los enunciados de las secciones 2 y 3 documentan la evaluación inicial. Para el
 **podría ocurrir que** los defectos se descubran todos juntos al final y no alcance el tiempo para corregirlos,
 **lo que provocaría** que se entregue la v1.0 sin alcanzar el 70 % de cobertura de la lógica crítica o con errores en caja y comandas.
 
+**Actualización al 08/12/2026.** David Ascencio dejó de trabajar en el equipo. El encargado de cada entregable asumió sus pruebas. Se conserva la meta del 70 % de cobertura de la lógica crítica y queda pendiente consolidar la evidencia de las pruebas realizadas.
+
 ### R-06 — Conexión a Internet en la cafetería
 
 **Debido a** que el acta restringe el sistema a funcionar con Wi-Fi y establece que la sincronización con cocina debe ser ≤ 3 s, pero aún no se ha medido la red real de CaffeBar,
@@ -71,41 +75,43 @@ Los enunciados de las secciones 2 y 3 documentan la evaluación inicial. Para el
 **podría ocurrir que** al piloto salgamos con datos personales sin una política de tratamiento aprobada o con el texto de aceptación incompleto,
 **lo que provocaría** incumplimiento normativo para CaffeBar, posible sanción y que no se cumpla el objetivo específico de seguridad y cumplimiento.
 
-### R-08 — Información del cliente para configurar el sistema
+**Actualización al 08/12/2026.** Felipe quedó a cargo de la política de tratamiento de datos, que ya está implementada en el entregable de seguridad 8.4.1. Se cerró el riesgo relativo a la falta de la política.
 
-**Debido a** que las suposiciones del acta dependen de que Pepito Pérez entregue oportunamente productos, precios, promociones y reglas de fidelización, y de que no hay una fecha límite acordada para esa entrega,
-**podría ocurrir que** los datos lleguen tarde o incompletos,
-**lo que provocaría** que no se pueda cargar el menú real ni configurar la fidelización antes del piloto.
-
-### R-09 — Alcance amplio frente al tiempo disponible
+### R-08 — Alcance amplio frente al tiempo disponible
 
 **Debido a** que la línea base anterior a CC-03 contemplaba 31 entregables y que el documento de requerimientos ya tiene 63 requisitos funcionales (incluyendo notificaciones push, acceso remoto y promociones),
 **podría ocurrir que** el equipo no alcance a implementar todo con calidad en el plazo,
 **lo que provocaría** que se entreguen módulos incompletos o se recorte alcance sin acordarlo antes con el cliente.
 
+**Actualización al 08/12/2026.** Se entregará lo que el equipo alcance a completar para el 08/12. El detalle del alcance efectivamente entregado queda pendiente de registro.
+
 ---
 
 ## 3. Riesgos tecnológicos
 
-> Las causas de R-10 a R-12 parten de que el equipo no domina estas tecnologías (dato aportado por el gerente). Conviene respaldarlas con evidencia, por ejemplo una encuesta corta de experiencia por integrante, antes de dar el plan por cerrado.
+> La evaluación inicial de R-09 a R-11 tuvo en cuenta la experiencia del equipo con cada tecnología al inicio del proyecto.
 
-### R-10 — Falta de conocimiento en Spring Boot
+### R-09 — Falta de conocimiento en Spring Boot
 
 **Debido a** que el backend se construye con Spring Boot, que el equipo de backend (Diego Gómez y Diego Bolaños) no tiene experiencia previa con este framework, y que la configuración de la arquitectura (8.1.1) es el primer entregable de la ruta crítica, con 3 días y sin holgura,
 **podría ocurrir que** la curva de aprendizaje alargue la configuración de la arquitectura, la autenticación y el control de acceso por rol,
 **lo que provocaría** que se retrase toda la ruta crítica, porque autenticación (2.1.1) y roles (2.3.1) dependen de ese entregable.
 
-### R-11 — Falta de conocimiento en STOMP/SockJS y sincronización en tiempo real
+### R-10 — Falta de conocimiento en STOMP/SockJS y sincronización en tiempo real
 
 **Debido a** que la comunicación entre meseros y cocina se basa en STOMP sobre SockJS, que el entregable de sincronización en tiempo real (8.2.1) tiene solo 2 días y un único responsable (Diego Gómez), y que el criterio de aceptación exige ≤ 3 s en el 95 % de los casos,
 **podría ocurrir que** la conexión se caiga, no se reconecte sola o supere los 3 s al haber varios dispositivos conectados,
 **lo que provocaría** que las comandas lleguen tarde o no lleguen a cocina, y que se incumpla el objetivo de comunicación en tiempo real y los requisitos RF-18, RF-21, RF-25 y RF-26.
 
-### R-12 — Despliegue en producción sin experiencia ni entorno definido
+**Actualización al 08/12/2026.** Se completó la integración de STOMP y la sincronización funciona en el entorno desplegado. R-10 quedó cerrado.
+
+### R-11 — Despliegue en producción sin experiencia ni entorno definido
 
 **Debido a** que el acta exige el backend en producción con HTTPS antes del 15/12/2026, que el despliegue (8.5.1) dura 3 días al final de la ruta crítica, y que el equipo no tiene experiencia desplegando y, aunque el 10/11 se eligió el hosting (Render para el backend y Neon para la base de datos, con planes gratuitos), aún no hay un despliegue de prueba y el costo registrado para el hosting no corresponde a esa elección,
 **podría ocurrir que** surjan problemas de configuración (servidor, base de datos, certificado HTTPS, variables de entorno) o que el hosting elegido tenga un costo o limitaciones no previstas,
 **lo que provocaría** que la app no esté en producción para el piloto, o que se necesite un gasto adicional no contemplado en el presupuesto.
+
+**Actualización al 08/12/2026.** Como medida de mitigación, se desplegó el backend en Render con la base de datos en Neon antes de lo previsto en la ruta crítica.
 
 
 ---
@@ -116,7 +122,7 @@ Se usa una escala de 5 niveles para la probabilidad y otra para el impacto (1 = 
 
 ### 4.1 Probabilidad
 
-| Nivel | Categoría | Probabilidad de que ocurra antes del 15/12/2026 | Criterio orientativo |
+| Nivel | Categoría | Probabilidad de que ocurra antes de la fecha de entrega aplicable | Criterio orientativo |
 |:-----:|-----------|:-----------------------------------------------:|----------------------|
 | 1 | Muy baja | < 10 % | Solo ocurriría por una circunstancia excepcional |
 | 2 | Baja | 10 % a menos de 30 % | Puede ocurrir, pero no hay señales hoy |
@@ -144,26 +150,23 @@ Cada celda muestra el color del nivel y los riesgos ubicados en ella en la evalu
 | P \ I | 1 Muy bajo | 2 Bajo | 3 Medio | 4 Alto | 5 Muy alto |
 |:-----:|:----------:|:------:|:-------:|:------:|:----------:|
 | **5 Muy alta** | 🟡 | 🟠 | 🔴 | 🔴 | 🔴 |
-| **4 Alta** | 🟢 | 🟡 | 🟠<br>**R-09** | 🔴<br>**R-02**<br>**R-10**<br>**R-11** | 🔴<br>**R-01** |
-| **3 Media** | 🟢 | 🟡 | 🟡<br>**R-08** | 🟠<br>**R-03**<br>**R-04**<br>**R-05**<br>**R-07** | 🔴<br>**R-12** |
+| **4 Alta** | 🟢 | 🟡 | 🟠<br>**R-08** | 🔴<br>**R-02**<br>**R-09**<br>**R-10** | 🔴<br>**R-01** |
+| **3 Media** | 🟢 | 🟡 | 🟡 | 🟠<br>**R-03**<br>**R-04**<br>**R-05**<br>**R-07** | 🔴<br>**R-11** |
 | **2 Baja** | 🟢 | 🟢 | 🟡 | 🟡<br>**R-06** | 🟠 |
 | **1 Muy baja** | 🟢 | 🟢 | 🟢 | 🟢 | 🟡 |
-
-> La ubicación de cada riesgo es una propuesta inicial, por validar con el equipo.
 
 | Riesgo | Tema | P | I | Nivel | Clasificación |
 |:------:|------|:-:|:-:|:-----:|:-------------:|
 | R-01 | Plazo de la ruta crítica | 4 | 5 | 20 | 🔴 Crítico |
-| R-10 | Falta de conocimiento en Spring Boot | 4 | 4 | 16 | 🔴 Crítico |
-| R-11 | Falta de conocimiento en STOMP/SockJS | 4 | 4 | 16 | 🔴 Crítico |
+| R-09 | Falta de conocimiento en Spring Boot | 4 | 4 | 16 | 🔴 Crítico |
+| R-10 | Falta de conocimiento en STOMP/SockJS | 4 | 4 | 16 | 🔴 Crítico |
 | R-02 | Disponibilidad del equipo | 4 | 4 | 16 | 🔴 Crítico |
-| R-12 | Despliegue en producción | 3 | 5 | 15 | 🔴 Crítico |
-| R-09 | Alcance amplio | 4 | 3 | 12 | 🟠 Alto |
+| R-11 | Despliegue en producción | 3 | 5 | 15 | 🔴 Crítico |
+| R-08 | Alcance amplio | 4 | 3 | 12 | 🟠 Alto |
 | R-03 | Concentración de la carga en Gómez | 3 | 4 | 12 | 🟠 Alto |
 | R-04 | Módulo de caja sin holgura | 3 | 4 | 12 | 🟠 Alto |
 | R-05 | Pruebas con un solo tester | 3 | 4 | 12 | 🟠 Alto |
 | R-07 | Ley 1581 de 2012 | 3 | 4 | 12 | 🟠 Alto |
-| R-08 | Información del cliente | 3 | 3 | 9 | 🟡 Medio |
 | R-06 | Conexión a Internet | 2 | 4 | 8 | 🟡 Medio |
 
 ### 4.4 Clasificación y qué se hace en cada nivel
@@ -188,17 +191,15 @@ Cada celda muestra el color del nivel y los riesgos ubicados en ella en la evalu
 
 Las secciones 5.2 a 5.4 conservan las hipótesis y respuestas del ejercicio inicial para trazabilidad. En ese ejercicio se usó el punto medio de probabilidad (60 % para P4 y 40 % para P3) y 371 h de esfuerzo base. Las horas de atraso y bloqueo allí valoradas representan aproximaciones históricas de exposición, con posible solapamiento. Consultar el seguimiento para decidir acciones y el presupuesto para consultar su estado financiero.
 
-### 5.2 Impacto en horas-persona (supuestos) (evaluación inicial)
-
-> Todas las cifras de esta tabla son supuestos del gerente, por validar con el equipo.
+### 5.2 Impacto en horas-persona (evaluación inicial)
 
 | Riesgo | Nivel P / I | P | Impacto (h) | Cómo se calculó |
 |:------:|:-----------:|:--:|:-----------:|-----------------|
 | R-01 | 4 / 5 | 60 % | 160 | ≈ 8 días hábiles de retraso (hasta el ~23/12 con el calendario de lunes a domingo) × 5 personas × 4 h |
 | R-02 | 4 / 4 | 60 % | 90 | Capacidad perdida: 1 de cada 4 h/día durante ~18 días hábiles de parciales y entregas × 5 personas |
-| R-10 | 4 / 4 | 60 % | 80 | 5 días de retraso en 8.1.1 × 4 personas bloqueadas (los demás entregables dependen de él) × 4 h |
-| R-11 | 4 / 4 | 60 % | 64 | Retrabajo de la sincronización (8.2.1) y de los módulos que la usan: 8 días × 2 personas × 4 h |
-| R-12 | 3 / 5 | 40 % | 120 | Despliegue de emergencia y repetición de la validación: 10 días × 3 personas × 4 h (más el hosting en pesos, pendiente) |
+| R-09 | 4 / 4 | 60 % | 80 | 5 días de retraso en 8.1.1 × 4 personas bloqueadas (los demás entregables dependen de él) × 4 h |
+| R-10 | 4 / 4 | 60 % | 64 | Retrabajo de la sincronización (8.2.1) y de los módulos que la usan: 8 días × 2 personas × 4 h |
+| R-11 | 3 / 5 | 40 % | 120 | Despliegue de emergencia y repetición de la validación: 10 días × 3 personas × 4 h (más el hosting en pesos, pendiente) |
 
 ### 5.3 Comparación: no hacer nada frente a mitigar (evaluación inicial)
 
@@ -206,12 +207,12 @@ Las secciones 5.2 a 5.4 conservan las hipótesis y respuestas del ejercicio inic
 |:------:|:---:|:---:|:---:|:---:|:---:|:---:|----------|
 | R-01 | 96,0 | 30 % | 48,0 | 32 | **80,0** | 16,0 | Mitigar y escalar |
 | R-02 | 54,0 | 35 % | 31,5 | 12 | **43,5** | 10,5 | Mitigar |
-| R-10 | 48,0 | 25 % | 20,0 | 16 | **36,0** | 12,0 | Mitigar |
-| R-11 | 38,4 | 25 % | 16,0 | 16 | **32,0** | 6,4 | Mitigar |
-| R-12 | 48,0 | 15 % | 18,0 | 20 | **38,0** | 10,0 | Transferir y mitigar |
+| R-09 | 48,0 | 25 % | 20,0 | 16 | **36,0** | 12,0 | Mitigar |
+| R-10 | 38,4 | 25 % | 16,0 | 16 | **32,0** | 6,4 | Mitigar |
+| R-11 | 48,0 | 15 % | 18,0 | 20 | **38,0** | 10,0 | Transferir y mitigar |
 | **Total** | **284,4** | | **133,5** | **96** | **229,5** | **54,9** | |
 
-La comparación inicial arroja un ahorro teórico de 54,9 h bajo sus supuestos. La validación de la latencia y la reconexión de R-11 se mantiene ligada al criterio de aceptación de 8.2.1.
+La comparación inicial arroja un ahorro teórico de 54,9 h bajo sus supuestos.
 
 ### 5.4 Respuesta a cada riesgo crítico (evaluación inicial)
 
@@ -219,9 +220,9 @@ La comparación inicial arroja un ahorro teórico de 54,9 h bajo sus supuestos. 
 |:------:|-------------------|----------|:---------:|-------------|------------|
 | R-01 | **Mitigar** + **Escalar** | Recalcular el cronograma con el inicio real (28/10) y el calendario vigente; paralelizar lo que tiene holgura; si la fecha de fin proyectada supera el 15/12, escalar al docente y al patrocinador para acordar fecha o recorte de alcance (p. ej. 7.4.1 promociones), y registrar que se escaló | 32 | Felipe | Fecha de fin recalculada > 15/12, o cualquier retraso en un entregable de la ruta crítica |
 | R-02 | **Mitigar** | Pedir a cada integrante su calendario de parciales y entregas; adelantar trabajo antes de esas semanas; reasignar en la reunión de seguimiento | 12 | Felipe | Un integrante informa que no cumplirá las 4 h/día, o un entregable crítico cierra con más de 1 día de retraso |
-| R-10 | **Mitigar** | Tutorial dirigido de Spring Boot para Gómez y Bolaños (8 h cada uno) antes de entregables que dependan del backend; revisión de código entre ambos | 16 | Diego Gómez | 8.1.1 o 2.1.1 con más de 1 día de retraso |
-| R-11 | **Mitigar** | Prototipo corto de STOMP/SockJS con reconexión automática (8 h) y prueba de latencia con varios dispositivos (8 h) antes de dar 8.2.1 por terminado | 16 | Diego Gómez | Prueba de latencia > 3 s o desconexiones sin reconexión |
-| R-12 | **Transferir** + **Mitigar** | Elegir un hosting gestionado que ya entregue HTTPS y base de datos configurados (transfiere esa parte al proveedor) y hacer un despliegue de prueba temprano, antes de 8.5.1 | 20 + hosting | Felipe y Diego Gómez | Despliegue de prueba sin hacer o fallido antes de 8.5.1 (el hosting ya se eligió el 10/11) |
+| R-09 | **Mitigar** | Tutorial dirigido de Spring Boot para Gómez y Bolaños (8 h cada uno) antes de entregables que dependan del backend; revisión de código entre ambos | 16 | Diego Gómez | 8.1.1 o 2.1.1 con más de 1 día de retraso |
+| R-10 | **Mitigar** | Prototipo corto de STOMP/SockJS con reconexión automática (8 h) y prueba de latencia con varios dispositivos (8 h) antes de dar 8.2.1 por terminado | 16 | Diego Gómez | Prueba de latencia > 3 s o desconexiones sin reconexión |
+| R-11 | **Transferir** + **Mitigar** | Elegir un hosting gestionado que ya entregue HTTPS y base de datos configurados (transfiere esa parte al proveedor) y hacer un despliegue de prueba temprano, antes de 8.5.1 | 20 + hosting | Felipe y Diego Gómez | Despliegue de prueba sin hacer o fallido antes de 8.5.1 (el hosting ya se eligió el 10/11) |
 
 ### 5.5 Reserva de contingencia
 
@@ -229,13 +230,12 @@ El ejercicio inicial estimó 133,5 h de exposición residual y 96 h de respuesta
 
 ### 5.6 Acciones preventivas del último sprint
 
-Tras CC-03, la ruta crítica planificada es de 46 días y la entrega del curso sigue fijada para el 15/12/2026. Para revisar el avance se toma el corte del 28/11 (S5) como último corte documentado. [Cronograma](cronograma-Appresso.md) · [Seguimiento del corte](Seguimiento%20de%20Riesgos%20Appresso.md#312-seguimiento-de-los-cortes-s3-a-s5)
+CC-03 dejó una ruta crítica planificada de 46 días. La entrega se adelantó al **08/12/2026**. Al corte S6 (05/12) había 20 paquetes terminados y el costo real seguía parcial. [Cronograma](cronograma-Appresso.md) · [Seguimiento de los cortes](Seguimiento%20de%20Riesgos%20Appresso.md#312-seguimiento-de-los-cortes-s3-a-s6)
 
-- **R-01, R-04 y R-05 · Ruta crítica, caja y pruebas.** Priorizar 6.3.1 y luego 6.3.2 para habilitar el cierre de caja de 6.5.1. Bolaños y Stiven verifican cada entrega con pruebas de saldos separados, doble confirmación, decisiones de retiro y trazabilidad. El equipo adjunta la evidencia antes de solicitar revisión. Felipe revisa el avance y el informe de cobertura con David. Escalar si un paquete de caja acumula más de un día de retraso, falla una prueba de saldos o la lógica crítica queda por debajo del 70 % de cobertura.
-- **R-08 · QR del establecimiento.** Felipe coordina con el patrocinador la obtención y validación del QR de recepción antes de probar 6.2.1. Registrar si falta el QR o si el escaneo apunta a una cuenta distinta.
-- **R-06 y R-11 · Red y sincronización.** Verificar en dispositivos reales el aviso de comanda lista de 5.2.1 en menos de 3 s y la reconexión. Registrar dispositivo, red y tiempos. Repetir en el Wi-Fi de CaffeBar para el piloto y escalar si falla la reconexión o se incumple el umbral aplicable.
-- **R-16 · Notificaciones de retiro.** Felipe coordina la confirmación del responsable técnico y la prueba temprana con Firebase Cloud Messaging. Verificar la entrega con la app cerrada en ≤ 5 s y al recuperar conexión. Escalar si falta el prototipo al iniciar 6.3.2, si el aviso supera el umbral o si falla con la app cerrada.
-- **R-09 y R-15 · Alcance de la consulta de puntos.** Avanzar con la consulta interna de 7.2.2 y revisar con el equipo y el patrocinador si «Mis puntos» sigue en la v1.0. Si se aprueba un cambio, registrar la decisión y actualizar la EDT, los requisitos y las pruebas afectadas.
-- **R-12 y R-14 · Entorno interno.** Usar los despliegues internos con Render y Neon aprobados en CC-03 para validar los entregables. Al corte consta el arranque local contra Neon del 25/11 y faltaba evidencia de la ejecución en Render. Registrar commit, resultado de arranque, HTTPS, conexión a PostgreSQL y tiempos de la primera petición tras inactividad. La publicación de producción corresponde a 8.5.1.
+- **R-01, R-04 y R-05 · Ruta crítica, caja y pruebas.** En S6 se terminaron 6.2.1 y 6.3.1. Priorizar la revisión de 6.3.2 para habilitar el cierre de caja de 6.5.1. El encargado de cada entregable ejecuta sus pruebas y adjunta los resultados. En caja se verifican los saldos separados, la doble confirmación, las decisiones de retiro y la trazabilidad. Felipe consolida los resultados con los encargados. Escalar si falla una prueba de saldos o la cobertura de la lógica crítica queda por debajo del 70 %.
+- **R-06 · Red de la cafetería.** Para el piloto, verificar en el Wi-Fi de CaffeBar y con dispositivos reales el aviso de comanda lista de 5.2.1 en menos de 3 s y la reconexión. Registrar dispositivo, red y tiempos.
+- **R-14 · Notificaciones de retiro.** Durante la revisión de 6.3.2, Felipe coordina la confirmación del responsable técnico y del estado de Firebase Cloud Messaging. Verificar la entrega con la app cerrada en ≤ 5 s y al recuperar conexión. Escalar si falta la prueba, si el aviso supera el umbral o si falla con la app cerrada.
+- **R-08 · Alcance de fidelización.** En S6, 7.2.1 y 7.2.2 estaban en revisión. Confirmar cuáles se incluyeron en la entrega del 08/12 y si 7.2.2 incluyó la vista «Mis puntos». Si se aprueba un cambio, registrar la decisión y las pruebas afectadas.
+- **R-11 y R-13 · Alojamiento.** El despliegue anticipado en Render con la base de datos en Neon cerró R-11 y el entregable 8.5.1 quedó terminado en S6. Para la entrega del curso se usaron los planes gratuitos y se aceptó la posible suspensión por inactividad (R-13).
 
 Los responsables y disparadores de cada riesgo se revisan en la reunión de seguimiento. Allí se registran la evidencia, los incumplimientos y las decisiones que afecten la fecha, el alcance o la reserva. [Respuestas vigentes](Seguimiento%20de%20Riesgos%20Appresso.md#3-respuesta-a-cada-riesgo) · [Verificaciones de calidad](Plan%20de%20Calidad%20Appresso.md#31-verificaciones-del-último-sprint)
