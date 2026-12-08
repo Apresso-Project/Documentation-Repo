@@ -201,6 +201,16 @@ _Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El to
 |             |        |       |
 | **Total**   |        | **9** |
 
+
+## 6.2.1 — Transferencias QR
+
+| Nombre      | Semana | Horas |
+| ----------- | :----: | :---: |
+| Juan Aragon |   S6   |   15  |
+|             |        |       |
+|             |        |       |
+| **Total**   |        | **15**|
+
 ## 4.2.2 Modificación y cancelación de pedidos
 
 | Nombre        | Semana | Horas |
