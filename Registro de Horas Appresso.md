@@ -214,9 +214,18 @@ _Al corte de S3 se habían registrado 55 h en la semana y 95 h acumuladas. El to
 
 | Nombre        | Semana | Horas |
 | ------------- | :----: | :---: |
-| Diego Bolaños |   S6   |   6   |
+| Diego Gomez |   S6   |   6   |
 |               |        |       |
 |               |        |       |
 | **Total**     |        | **6** |
+
+## 6.3.2. Solicitudes de retiro y trazabilidad
+
+| Nombre        | Semana | Horas |
+| ------------- | :----: | :---: |
+| Diego Gomez |   S6   |   10   |
+|               |        |       |
+|               |        |       |
+| **Total**     |        | **10** |
 
 _Las 5 h corresponden al despliegue interno adelantado por CC-03, fuera del alcance del despliegue final de producción de 8.5.1. Se incluyen en las horas reales trabajadas._
